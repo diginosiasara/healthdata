@@ -1,0 +1,11 @@
+id,codigo,nombre,tipo,municipio,ficticio
+1,CEN-DEMO-01,Hospital Demo 1,hospital,Rioseco Demo,1
+2,CEN-DEMO-02,Hospital Demo 2,hospital,Rioseco Demo,1
+3,CEN-DEMO-03,Hospital Demo 3,hospital,Rioseco Demo,1
+4,CEN-DEMO-04,Centro de Salud Demo 4,centro_salud,Rioseco Demo,1
+5,CEN-DEMO-05,Centro de Salud Demo 5,centro_salud,Rioseco Demo,1
+6,CEN-DEMO-06,Centro de Salud Demo 6,centro_salud,Rioseco Demo,1
+7,CEN-DEMO-07,Centro de Salud Demo 7,centro_salud,Villaverde Demo,1
+8,CEN-DEMO-08,Centro de Salud Demo 8,centro_salud,Villaverde Demo,1
+9,CEN-DEMO-09,Centro de Salud Demo 9,centro_salud,Rioseco Demo,1
+10,CEN-DEMO-10,Centro de Salud Demo 10,centro_salud,Rioseco Demo,1

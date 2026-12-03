@@ -1,0 +1,301 @@
+id,codigo,paciente_id,tipo,estado,fecha,dias_tramitacion,ficticio
+1,SOL-DEMO-0001,79,Copia de informe,Resuelta,2026-01-18,19,1
+2,SOL-DEMO-0002,282,Copia de informe,Resuelta,2026-03-30,9,1
+3,SOL-DEMO-0003,469,Copia de informe,En tramitación,2026-05-14,,1
+4,SOL-DEMO-0004,433,Actualización de datos,Resuelta,2025-03-10,5,1
+5,SOL-DEMO-0005,416,Acceso a información,Recibida,2025-08-20,,1
+6,SOL-DEMO-0006,344,Justificante,Resuelta,2025-11-01,2,1
+7,SOL-DEMO-0007,437,Consulta administrativa,Recibida,2026-08-28,,1
+8,SOL-DEMO-0008,279,Acceso a información,Resuelta,2025-08-26,16,1
+9,SOL-DEMO-0009,97,Acceso a información,Recibida,2025-05-13,,1
+10,SOL-DEMO-0010,37,Consulta administrativa,Recibida,2025-04-12,,1
+11,SOL-DEMO-0011,242,Consulta administrativa,Resuelta,2025-11-15,1,1
+12,SOL-DEMO-0012,368,Actualización de datos,Resuelta,2026-05-11,9,1
+13,SOL-DEMO-0013,403,Acceso a información,En tramitación,2025-06-11,,1
+14,SOL-DEMO-0014,255,Actualización de datos,En tramitación,2026-05-25,,1
+15,SOL-DEMO-0015,183,Actualización de datos,Recibida,2026-05-26,,1
+16,SOL-DEMO-0016,170,Copia de informe,En tramitación,2026-08-04,,1
+17,SOL-DEMO-0017,354,Consulta administrativa,En tramitación,2026-05-01,,1
+18,SOL-DEMO-0018,74,Justificante,Resuelta,2024-12-20,14,1
+19,SOL-DEMO-0019,29,Actualización de datos,Recibida,2025-08-11,,1
+20,SOL-DEMO-0020,222,Copia de informe,Recibida,2025-09-13,,1
+21,SOL-DEMO-0021,13,Actualización de datos,Recibida,2026-09-22,,1
+22,SOL-DEMO-0022,329,Acceso a información,En tramitación,2025-03-12,,1
+23,SOL-DEMO-0023,374,Consulta administrativa,Resuelta,2026-03-30,17,1
+24,SOL-DEMO-0024,215,Justificante,En tramitación,2026-11-13,,1
+25,SOL-DEMO-0025,128,Actualización de datos,Resuelta,2026-01-30,10,1
+26,SOL-DEMO-0026,312,Copia de informe,En tramitación,2025-05-24,,1
+27,SOL-DEMO-0027,464,Acceso a información,Resuelta,2025-10-05,10,1
+28,SOL-DEMO-0028,130,Copia de informe,Recibida,2025-04-24,,1
+29,SOL-DEMO-0029,49,Copia de informe,Resuelta,2025-03-28,9,1
+30,SOL-DEMO-0030,477,Actualización de datos,En tramitación,2026-07-08,,1
+31,SOL-DEMO-0031,280,Actualización de datos,En tramitación,2025-06-21,,1
+32,SOL-DEMO-0032,76,Actualización de datos,Resuelta,2025-09-24,19,1
+33,SOL-DEMO-0033,461,Justificante,Recibida,2025-07-10,,1
+34,SOL-DEMO-0034,247,Actualización de datos,En tramitación,2025-08-21,,1
+35,SOL-DEMO-0035,26,Justificante,Resuelta,2026-03-07,2,1
+36,SOL-DEMO-0036,411,Copia de informe,Recibida,2025-10-28,,1
+37,SOL-DEMO-0037,43,Acceso a información,Resuelta,2025-07-05,7,1
+38,SOL-DEMO-0038,63,Consulta administrativa,Resuelta,2025-11-08,20,1
+39,SOL-DEMO-0039,379,Acceso a información,Recibida,2025-06-23,,1
+40,SOL-DEMO-0040,166,Actualización de datos,En tramitación,2026-07-05,,1
+41,SOL-DEMO-0041,317,Copia de informe,Resuelta,2026-04-28,8,1
+42,SOL-DEMO-0042,459,Copia de informe,Recibida,2026-07-21,,1
+43,SOL-DEMO-0043,459,Copia de informe,Recibida,2025-10-16,,1
+44,SOL-DEMO-0044,323,Consulta administrativa,Resuelta,2025-09-11,19,1
+45,SOL-DEMO-0045,244,Actualización de datos,Resuelta,2025-09-12,11,1
+46,SOL-DEMO-0046,236,Justificante,En tramitación,2026-09-18,,1
+47,SOL-DEMO-0047,218,Actualización de datos,Resuelta,2026-03-04,14,1
+48,SOL-DEMO-0048,131,Justificante,Resuelta,2025-09-14,11,1
+49,SOL-DEMO-0049,226,Copia de informe,En tramitación,2025-08-12,,1
+50,SOL-DEMO-0050,467,Copia de informe,En tramitación,2026-02-03,,1
+51,SOL-DEMO-0051,497,Acceso a información,En tramitación,2026-04-24,,1
+52,SOL-DEMO-0052,362,Justificante,En tramitación,2025-06-03,,1
+53,SOL-DEMO-0053,289,Acceso a información,En tramitación,2025-11-14,,1
+54,SOL-DEMO-0054,115,Acceso a información,Recibida,2025-07-21,,1
+55,SOL-DEMO-0055,469,Consulta administrativa,Resuelta,2025-09-19,8,1
+56,SOL-DEMO-0056,332,Acceso a información,Recibida,2026-05-18,,1
+57,SOL-DEMO-0057,445,Acceso a información,Resuelta,2026-08-13,13,1
+58,SOL-DEMO-0058,134,Justificante,Recibida,2026-04-08,,1
+59,SOL-DEMO-0059,162,Consulta administrativa,En tramitación,2025-06-25,,1
+60,SOL-DEMO-0060,491,Justificante,En tramitación,2026-04-08,,1
+61,SOL-DEMO-0061,45,Actualización de datos,Recibida,2025-09-28,,1
+62,SOL-DEMO-0062,235,Actualización de datos,Recibida,2025-08-08,,1
+63,SOL-DEMO-0063,322,Copia de informe,Recibida,2025-06-23,,1
+64,SOL-DEMO-0064,306,Justificante,Resuelta,2026-07-13,9,1
+65,SOL-DEMO-0065,4,Copia de informe,Resuelta,2025-02-07,18,1
+66,SOL-DEMO-0066,154,Consulta administrativa,En tramitación,2026-01-07,,1
+67,SOL-DEMO-0067,18,Actualización de datos,En tramitación,2025-05-10,,1
+68,SOL-DEMO-0068,461,Copia de informe,En tramitación,2025-06-03,,1
+69,SOL-DEMO-0069,424,Justificante,Resuelta,2025-05-13,14,1
+70,SOL-DEMO-0070,468,Consulta administrativa,Resuelta,2026-09-03,7,1
+71,SOL-DEMO-0071,107,Justificante,Recibida,2026-03-21,,1
+72,SOL-DEMO-0072,378,Copia de informe,En tramitación,2026-11-25,,1
+73,SOL-DEMO-0073,110,Consulta administrativa,Resuelta,2026-01-22,11,1
+74,SOL-DEMO-0074,121,Actualización de datos,Resuelta,2026-10-07,6,1
+75,SOL-DEMO-0075,12,Acceso a información,En tramitación,2025-01-07,,1
+76,SOL-DEMO-0076,241,Copia de informe,Resuelta,2025-10-23,12,1
+77,SOL-DEMO-0077,397,Consulta administrativa,En tramitación,2024-12-19,,1
+78,SOL-DEMO-0078,460,Justificante,Resuelta,2026-05-29,1,1
+79,SOL-DEMO-0079,398,Copia de informe,Resuelta,2025-08-23,13,1
+80,SOL-DEMO-0080,378,Actualización de datos,Resuelta,2026-06-12,16,1
+81,SOL-DEMO-0081,373,Justificante,En tramitación,2026-11-26,,1
+82,SOL-DEMO-0082,437,Actualización de datos,En tramitación,2025-11-04,,1
+83,SOL-DEMO-0083,48,Justificante,En tramitación,2025-07-01,,1
+84,SOL-DEMO-0084,310,Actualización de datos,Recibida,2025-08-09,,1
+85,SOL-DEMO-0085,11,Copia de informe,En tramitación,2026-03-08,,1
+86,SOL-DEMO-0086,139,Actualización de datos,Resuelta,2025-04-29,16,1
+87,SOL-DEMO-0087,12,Copia de informe,Resuelta,2024-12-11,4,1
+88,SOL-DEMO-0088,137,Actualización de datos,En tramitación,2026-09-26,,1
+89,SOL-DEMO-0089,406,Acceso a información,Resuelta,2025-09-12,20,1
+90,SOL-DEMO-0090,364,Copia de informe,En tramitación,2025-07-31,,1
+91,SOL-DEMO-0091,8,Actualización de datos,En tramitación,2026-09-02,,1
+92,SOL-DEMO-0092,327,Consulta administrativa,Resuelta,2026-09-22,8,1
+93,SOL-DEMO-0093,60,Actualización de datos,En tramitación,2025-10-26,,1
+94,SOL-DEMO-0094,62,Copia de informe,En tramitación,2026-06-02,,1
+95,SOL-DEMO-0095,84,Actualización de datos,En tramitación,2025-05-23,,1
+96,SOL-DEMO-0096,102,Consulta administrativa,En tramitación,2025-12-29,,1
+97,SOL-DEMO-0097,469,Acceso a información,Recibida,2026-03-06,,1
+98,SOL-DEMO-0098,133,Justificante,En tramitación,2026-01-27,,1
+99,SOL-DEMO-0099,71,Copia de informe,Recibida,2026-07-21,,1
+100,SOL-DEMO-0100,379,Actualización de datos,Recibida,2026-10-22,,1
+101,SOL-DEMO-0101,205,Justificante,Recibida,2025-02-18,,1
+102,SOL-DEMO-0102,450,Copia de informe,Resuelta,2025-04-21,5,1
+103,SOL-DEMO-0103,379,Actualización de datos,Resuelta,2026-07-23,1,1
+104,SOL-DEMO-0104,13,Actualización de datos,Resuelta,2025-12-15,11,1
+105,SOL-DEMO-0105,204,Justificante,Recibida,2025-11-07,,1
+106,SOL-DEMO-0106,372,Justificante,Recibida,2025-02-18,,1
+107,SOL-DEMO-0107,433,Acceso a información,Resuelta,2024-12-21,7,1
+108,SOL-DEMO-0108,81,Justificante,Recibida,2026-02-14,,1
+109,SOL-DEMO-0109,266,Justificante,Recibida,2025-10-17,,1
+110,SOL-DEMO-0110,234,Consulta administrativa,Recibida,2025-09-12,,1
+111,SOL-DEMO-0111,380,Justificante,Resuelta,2026-09-23,4,1
+112,SOL-DEMO-0112,163,Consulta administrativa,Recibida,2025-01-06,,1
+113,SOL-DEMO-0113,99,Copia de informe,Resuelta,2026-03-30,12,1
+114,SOL-DEMO-0114,166,Actualización de datos,Resuelta,2025-11-18,19,1
+115,SOL-DEMO-0115,420,Justificante,Recibida,2025-06-29,,1
+116,SOL-DEMO-0116,179,Acceso a información,En tramitación,2026-09-03,,1
+117,SOL-DEMO-0117,495,Consulta administrativa,En tramitación,2026-02-17,,1
+118,SOL-DEMO-0118,222,Acceso a información,En tramitación,2025-04-26,,1
+119,SOL-DEMO-0119,140,Copia de informe,Recibida,2025-08-29,,1
+120,SOL-DEMO-0120,278,Copia de informe,Resuelta,2026-02-28,11,1
+121,SOL-DEMO-0121,392,Actualización de datos,En tramitación,2026-04-20,,1
+122,SOL-DEMO-0122,409,Justificante,Resuelta,2026-04-21,8,1
+123,SOL-DEMO-0123,495,Actualización de datos,Recibida,2025-10-02,,1
+124,SOL-DEMO-0124,495,Justificante,En tramitación,2025-10-25,,1
+125,SOL-DEMO-0125,114,Consulta administrativa,En tramitación,2026-01-24,,1
+126,SOL-DEMO-0126,22,Acceso a información,Resuelta,2025-06-06,11,1
+127,SOL-DEMO-0127,441,Justificante,Recibida,2026-05-22,,1
+128,SOL-DEMO-0128,9,Justificante,Recibida,2025-02-11,,1
+129,SOL-DEMO-0129,444,Consulta administrativa,Recibida,2025-06-05,,1
+130,SOL-DEMO-0130,439,Copia de informe,En tramitación,2025-03-17,,1
+131,SOL-DEMO-0131,224,Justificante,En tramitación,2026-03-04,,1
+132,SOL-DEMO-0132,191,Justificante,Resuelta,2026-05-17,15,1
+133,SOL-DEMO-0133,392,Justificante,Resuelta,2026-07-12,15,1
+134,SOL-DEMO-0134,137,Copia de informe,En tramitación,2026-06-07,,1
+135,SOL-DEMO-0135,347,Consulta administrativa,Resuelta,2026-10-11,16,1
+136,SOL-DEMO-0136,262,Acceso a información,Resuelta,2025-10-20,10,1
+137,SOL-DEMO-0137,404,Consulta administrativa,En tramitación,2026-03-11,,1
+138,SOL-DEMO-0138,96,Consulta administrativa,Recibida,2026-01-13,,1
+139,SOL-DEMO-0139,451,Consulta administrativa,Resuelta,2025-01-17,16,1
+140,SOL-DEMO-0140,64,Copia de informe,Recibida,2025-12-09,,1
+141,SOL-DEMO-0141,437,Actualización de datos,Recibida,2025-11-27,,1
+142,SOL-DEMO-0142,321,Copia de informe,Resuelta,2026-06-08,10,1
+143,SOL-DEMO-0143,481,Justificante,En tramitación,2024-12-20,,1
+144,SOL-DEMO-0144,297,Acceso a información,Resuelta,2026-05-26,20,1
+145,SOL-DEMO-0145,334,Consulta administrativa,En tramitación,2025-02-15,,1
+146,SOL-DEMO-0146,369,Justificante,En tramitación,2025-07-07,,1
+147,SOL-DEMO-0147,244,Actualización de datos,Resuelta,2026-02-17,11,1
+148,SOL-DEMO-0148,346,Consulta administrativa,En tramitación,2025-11-28,,1
+149,SOL-DEMO-0149,369,Acceso a información,Resuelta,2025-10-21,6,1
+150,SOL-DEMO-0150,10,Copia de informe,Recibida,2026-07-06,,1
+151,SOL-DEMO-0151,339,Justificante,En tramitación,2026-04-26,,1
+152,SOL-DEMO-0152,326,Actualización de datos,En tramitación,2025-03-13,,1
+153,SOL-DEMO-0153,492,Consulta administrativa,Recibida,2026-01-26,,1
+154,SOL-DEMO-0154,24,Copia de informe,En tramitación,2025-01-30,,1
+155,SOL-DEMO-0155,185,Consulta administrativa,En tramitación,2025-05-14,,1
+156,SOL-DEMO-0156,205,Actualización de datos,Recibida,2026-04-10,,1
+157,SOL-DEMO-0157,97,Actualización de datos,En tramitación,2025-06-21,,1
+158,SOL-DEMO-0158,56,Consulta administrativa,En tramitación,2025-01-07,,1
+159,SOL-DEMO-0159,37,Justificante,En tramitación,2025-09-20,,1
+160,SOL-DEMO-0160,69,Consulta administrativa,Resuelta,2026-04-10,9,1
+161,SOL-DEMO-0161,457,Justificante,En tramitación,2025-07-19,,1
+162,SOL-DEMO-0162,158,Justificante,En tramitación,2024-12-31,,1
+163,SOL-DEMO-0163,472,Actualización de datos,Recibida,2026-04-06,,1
+164,SOL-DEMO-0164,400,Actualización de datos,En tramitación,2026-05-30,,1
+165,SOL-DEMO-0165,253,Copia de informe,En tramitación,2025-06-23,,1
+166,SOL-DEMO-0166,248,Actualización de datos,En tramitación,2025-09-03,,1
+167,SOL-DEMO-0167,208,Acceso a información,Resuelta,2025-09-16,19,1
+168,SOL-DEMO-0168,149,Copia de informe,Resuelta,2025-12-01,12,1
+169,SOL-DEMO-0169,161,Justificante,En tramitación,2025-07-15,,1
+170,SOL-DEMO-0170,87,Justificante,Resuelta,2026-08-25,17,1
+171,SOL-DEMO-0171,120,Actualización de datos,En tramitación,2025-06-18,,1
+172,SOL-DEMO-0172,39,Actualización de datos,En tramitación,2025-12-25,,1
+173,SOL-DEMO-0173,129,Actualización de datos,En tramitación,2025-10-24,,1
+174,SOL-DEMO-0174,32,Justificante,Resuelta,2025-01-06,5,1
+175,SOL-DEMO-0175,113,Acceso a información,Recibida,2025-03-05,,1
+176,SOL-DEMO-0176,80,Acceso a información,En tramitación,2025-12-25,,1
+177,SOL-DEMO-0177,27,Acceso a información,Recibida,2026-07-03,,1
+178,SOL-DEMO-0178,418,Consulta administrativa,En tramitación,2026-07-29,,1
+179,SOL-DEMO-0179,187,Acceso a información,En tramitación,2025-08-30,,1
+180,SOL-DEMO-0180,308,Justificante,En tramitación,2026-02-22,,1
+181,SOL-DEMO-0181,277,Justificante,Recibida,2026-04-05,,1
+182,SOL-DEMO-0182,127,Copia de informe,Recibida,2025-04-12,,1
+183,SOL-DEMO-0183,338,Acceso a información,En tramitación,2026-01-07,,1
+184,SOL-DEMO-0184,163,Actualización de datos,Recibida,2026-04-21,,1
+185,SOL-DEMO-0185,113,Consulta administrativa,Recibida,2025-01-15,,1
+186,SOL-DEMO-0186,87,Justificante,Resuelta,2026-08-31,2,1
+187,SOL-DEMO-0187,7,Acceso a información,Resuelta,2025-05-11,4,1
+188,SOL-DEMO-0188,319,Justificante,En tramitación,2025-01-14,,1
+189,SOL-DEMO-0189,500,Copia de informe,En tramitación,2025-09-04,,1
+190,SOL-DEMO-0190,489,Justificante,Recibida,2025-10-18,,1
+191,SOL-DEMO-0191,104,Acceso a información,Resuelta,2026-03-06,1,1
+192,SOL-DEMO-0192,467,Copia de informe,En tramitación,2025-07-04,,1
+193,SOL-DEMO-0193,208,Consulta administrativa,En tramitación,2025-09-16,,1
+194,SOL-DEMO-0194,232,Actualización de datos,Resuelta,2026-02-24,6,1
+195,SOL-DEMO-0195,27,Acceso a información,En tramitación,2026-02-10,,1
+196,SOL-DEMO-0196,482,Acceso a información,Recibida,2026-10-09,,1
+197,SOL-DEMO-0197,214,Consulta administrativa,Recibida,2025-09-09,,1
+198,SOL-DEMO-0198,249,Copia de informe,Recibida,2026-03-03,,1
+199,SOL-DEMO-0199,118,Consulta administrativa,Recibida,2025-01-22,,1
+200,SOL-DEMO-0200,188,Copia de informe,Resuelta,2025-03-12,7,1
+201,SOL-DEMO-0201,15,Copia de informe,Recibida,2026-09-18,,1
+202,SOL-DEMO-0202,140,Copia de informe,Resuelta,2025-03-05,15,1
+203,SOL-DEMO-0203,456,Actualización de datos,En tramitación,2025-11-22,,1
+204,SOL-DEMO-0204,419,Copia de informe,En tramitación,2026-05-01,,1
+205,SOL-DEMO-0205,21,Actualización de datos,En tramitación,2026-06-26,,1
+206,SOL-DEMO-0206,117,Acceso a información,Recibida,2026-09-14,,1
+207,SOL-DEMO-0207,350,Consulta administrativa,Resuelta,2025-01-21,16,1
+208,SOL-DEMO-0208,16,Actualización de datos,Recibida,2025-08-24,,1
+209,SOL-DEMO-0209,69,Justificante,Resuelta,2025-08-04,16,1
+210,SOL-DEMO-0210,233,Actualización de datos,En tramitación,2026-05-19,,1
+211,SOL-DEMO-0211,430,Consulta administrativa,En tramitación,2026-03-15,,1
+212,SOL-DEMO-0212,116,Acceso a información,En tramitación,2026-06-14,,1
+213,SOL-DEMO-0213,164,Justificante,Recibida,2025-05-21,,1
+214,SOL-DEMO-0214,21,Actualización de datos,Recibida,2025-03-09,,1
+215,SOL-DEMO-0215,186,Consulta administrativa,Recibida,2026-03-06,,1
+216,SOL-DEMO-0216,166,Copia de informe,Recibida,2025-04-26,,1
+217,SOL-DEMO-0217,50,Copia de informe,Resuelta,2025-10-24,12,1
+218,SOL-DEMO-0218,379,Acceso a información,Resuelta,2025-11-07,13,1
+219,SOL-DEMO-0219,268,Consulta administrativa,Resuelta,2025-10-22,19,1
+220,SOL-DEMO-0220,113,Copia de informe,Recibida,2026-07-19,,1
+221,SOL-DEMO-0221,136,Consulta administrativa,En tramitación,2025-11-20,,1
+222,SOL-DEMO-0222,379,Acceso a información,Recibida,2026-06-03,,1
+223,SOL-DEMO-0223,279,Consulta administrativa,En tramitación,2026-04-14,,1
+224,SOL-DEMO-0224,306,Copia de informe,En tramitación,2026-05-01,,1
+225,SOL-DEMO-0225,324,Actualización de datos,Recibida,2025-02-20,,1
+226,SOL-DEMO-0226,174,Consulta administrativa,Resuelta,2025-12-23,4,1
+227,SOL-DEMO-0227,241,Actualización de datos,Resuelta,2024-12-16,8,1
+228,SOL-DEMO-0228,89,Copia de informe,Recibida,2025-08-09,,1
+229,SOL-DEMO-0229,113,Actualización de datos,Recibida,2026-06-06,,1
+230,SOL-DEMO-0230,9,Copia de informe,En tramitación,2025-11-27,,1
+231,SOL-DEMO-0231,94,Justificante,Resuelta,2025-03-03,11,1
+232,SOL-DEMO-0232,249,Acceso a información,En tramitación,2025-06-21,,1
+233,SOL-DEMO-0233,311,Copia de informe,Recibida,2026-05-24,,1
+234,SOL-DEMO-0234,162,Justificante,En tramitación,2026-01-25,,1
+235,SOL-DEMO-0235,469,Actualización de datos,Recibida,2026-10-21,,1
+236,SOL-DEMO-0236,377,Actualización de datos,Recibida,2025-02-06,,1
+237,SOL-DEMO-0237,402,Actualización de datos,Resuelta,2025-09-19,9,1
+238,SOL-DEMO-0238,366,Justificante,En tramitación,2025-10-08,,1
+239,SOL-DEMO-0239,414,Consulta administrativa,Recibida,2025-05-11,,1
+240,SOL-DEMO-0240,375,Actualización de datos,En tramitación,2026-04-06,,1
+241,SOL-DEMO-0241,413,Copia de informe,Recibida,2026-10-25,,1
+242,SOL-DEMO-0242,430,Consulta administrativa,En tramitación,2026-02-10,,1
+243,SOL-DEMO-0243,384,Justificante,Recibida,2026-01-15,,1
+244,SOL-DEMO-0244,192,Acceso a información,Recibida,2025-08-15,,1
+245,SOL-DEMO-0245,242,Consulta administrativa,Recibida,2025-04-07,,1
+246,SOL-DEMO-0246,406,Acceso a información,En tramitación,2025-11-11,,1
+247,SOL-DEMO-0247,297,Acceso a información,Resuelta,2025-05-21,17,1
+248,SOL-DEMO-0248,202,Consulta administrativa,Resuelta,2026-02-13,19,1
+249,SOL-DEMO-0249,408,Consulta administrativa,En tramitación,2024-12-22,,1
+250,SOL-DEMO-0250,252,Justificante,Recibida,2026-01-08,,1
+251,SOL-DEMO-0251,251,Acceso a información,Recibida,2024-12-06,,1
+252,SOL-DEMO-0252,454,Acceso a información,Resuelta,2024-12-05,11,1
+253,SOL-DEMO-0253,41,Consulta administrativa,En tramitación,2026-01-26,,1
+254,SOL-DEMO-0254,419,Copia de informe,Recibida,2025-03-28,,1
+255,SOL-DEMO-0255,370,Acceso a información,En tramitación,2026-11-06,,1
+256,SOL-DEMO-0256,91,Actualización de datos,En tramitación,2025-06-26,,1
+257,SOL-DEMO-0257,415,Actualización de datos,Recibida,2025-05-07,,1
+258,SOL-DEMO-0258,291,Consulta administrativa,Recibida,2025-10-22,,1
+259,SOL-DEMO-0259,377,Actualización de datos,En tramitación,2026-08-02,,1
+260,SOL-DEMO-0260,374,Copia de informe,Resuelta,2026-05-16,17,1
+261,SOL-DEMO-0261,384,Consulta administrativa,Resuelta,2025-03-30,7,1
+262,SOL-DEMO-0262,487,Justificante,Recibida,2026-09-04,,1
+263,SOL-DEMO-0263,61,Copia de informe,Resuelta,2025-05-05,2,1
+264,SOL-DEMO-0264,218,Justificante,Resuelta,2025-05-19,4,1
+265,SOL-DEMO-0265,214,Justificante,Recibida,2025-07-20,,1
+266,SOL-DEMO-0266,384,Actualización de datos,Resuelta,2026-09-17,8,1
+267,SOL-DEMO-0267,344,Actualización de datos,Resuelta,2025-06-06,3,1
+268,SOL-DEMO-0268,443,Consulta administrativa,Resuelta,2025-07-06,8,1
+269,SOL-DEMO-0269,9,Acceso a información,Resuelta,2026-09-13,19,1
+270,SOL-DEMO-0270,236,Copia de informe,En tramitación,2025-02-22,,1
+271,SOL-DEMO-0271,7,Copia de informe,Recibida,2025-10-30,,1
+272,SOL-DEMO-0272,182,Consulta administrativa,En tramitación,2024-12-31,,1
+273,SOL-DEMO-0273,484,Acceso a información,Recibida,2025-05-04,,1
+274,SOL-DEMO-0274,299,Consulta administrativa,Resuelta,2026-06-05,9,1
+275,SOL-DEMO-0275,273,Consulta administrativa,Recibida,2026-11-05,,1
+276,SOL-DEMO-0276,248,Copia de informe,En tramitación,2024-12-14,,1
+277,SOL-DEMO-0277,236,Justificante,Resuelta,2025-04-04,6,1
+278,SOL-DEMO-0278,112,Acceso a información,En tramitación,2025-01-30,,1
+279,SOL-DEMO-0279,112,Actualización de datos,Resuelta,2025-02-22,6,1
+280,SOL-DEMO-0280,371,Justificante,Recibida,2025-06-04,,1
+281,SOL-DEMO-0281,432,Acceso a información,En tramitación,2025-06-28,,1
+282,SOL-DEMO-0282,84,Justificante,En tramitación,2026-03-07,,1
+283,SOL-DEMO-0283,171,Actualización de datos,En tramitación,2025-02-11,,1
+284,SOL-DEMO-0284,423,Copia de informe,Resuelta,2026-08-21,5,1
+285,SOL-DEMO-0285,450,Actualización de datos,Resuelta,2025-07-27,11,1
+286,SOL-DEMO-0286,252,Acceso a información,Recibida,2026-03-05,,1
+287,SOL-DEMO-0287,179,Consulta administrativa,En tramitación,2026-04-21,,1
+288,SOL-DEMO-0288,462,Consulta administrativa,Recibida,2026-01-24,,1
+289,SOL-DEMO-0289,458,Copia de informe,En tramitación,2026-01-21,,1
+290,SOL-DEMO-0290,164,Actualización de datos,En tramitación,2025-10-18,,1
+291,SOL-DEMO-0291,433,Copia de informe,En tramitación,2025-01-09,,1
+292,SOL-DEMO-0292,5,Justificante,Recibida,2026-04-29,,1
+293,SOL-DEMO-0293,212,Acceso a información,En tramitación,2026-06-11,,1
+294,SOL-DEMO-0294,330,Actualización de datos,Recibida,2025-07-26,,1
+295,SOL-DEMO-0295,361,Consulta administrativa,En tramitación,2026-08-16,,1
+296,SOL-DEMO-0296,140,Copia de informe,Recibida,2026-06-08,,1
+297,SOL-DEMO-0297,453,Acceso a información,En tramitación,2025-06-11,,1
+298,SOL-DEMO-0298,59,Actualización de datos,En tramitación,2025-03-09,,1
+299,SOL-DEMO-0299,398,Actualización de datos,Resuelta,2025-10-11,17,1
+300,SOL-DEMO-0300,12,Actualización de datos,En tramitación,2025-07-18,,1

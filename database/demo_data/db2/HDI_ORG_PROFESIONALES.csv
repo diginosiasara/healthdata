@@ -1,0 +1,41 @@
+id,codigo,nombre,categoria,centro_id,departamento,ficticio
+1,PROF-DEMO-001,Vera Blanco Prieto,Enfermero/a,10,AE.T.04,1
+2,PROF-DEMO-002,Daniel Ferrer Salvador,Codificador/a,9,AE.T.03,1
+3,PROF-DEMO-003,Laura Salvador Ibáñez,Administrativo/a,8,AE.T.01,1
+4,PROF-DEMO-004,Iván Marín Salvador,Administrativo/a,1,AE.T.08,1
+5,PROF-DEMO-005,Elena Ferrer Ortega,Médico/a,7,AE.T.01,1
+6,PROF-DEMO-006,Beatriz Jiménez Quintana,Médico/a,3,AE.Q.09,1
+7,PROF-DEMO-007,Marta Lozano Zamora,Administrativo/a,3,AE.M.07,1
+8,PROF-DEMO-008,Yago Zamora Ibáñez,Administrativo/a,7,AP.05,1
+9,PROF-DEMO-009,Yago Salvador Tejada,Enfermero/a,9,AP.09,1
+10,PROF-DEMO-010,Vera Prieto Blanco,Enfermero/a,6,AE.M.01,1
+11,PROF-DEMO-011,Iván Zamora Tejada,Técnico/a de documentación,9,AE.M.06,1
+12,PROF-DEMO-012,Ana Lozano Quintana,Codificador/a,2,AE.Q.05,1
+13,PROF-DEMO-013,Daniel Rubio Tejada,Administrativo/a,4,AE.T.07,1
+14,PROF-DEMO-014,Carla Ibáñez Delgado,Enfermero/a,10,AE.M.07,1
+15,PROF-DEMO-015,Hugo Aguirre Zamora,Enfermero/a,7,AE.T.09,1
+16,PROF-DEMO-016,Mateo Tejada Cabrera,Técnico/a de documentación,6,AE.T.04,1
+17,PROF-DEMO-017,Sara Tejada Quintana,Técnico/a de documentación,3,AE.Q.15,1
+18,PROF-DEMO-018,Carlos Delgado Cabrera,Técnico/a de documentación,2,AE.Q.11,1
+19,PROF-DEMO-019,Elena Blanco Prieto,Codificador/a,9,AE.Q.05,1
+20,PROF-DEMO-020,Alba Ortega Gallego,Administrativo/a,4,AE.M.09,1
+21,PROF-DEMO-021,Marta Marín Herrero,Codificador/a,6,AP.03,1
+22,PROF-DEMO-022,Emilio Jiménez Cabrera,Enfermero/a,6,AP.03,1
+23,PROF-DEMO-023,Daniel Aguirre Rubio,Técnico/a de documentación,5,AE.M.16,1
+24,PROF-DEMO-024,Beatriz Ibáñez Zamora,Técnico/a de documentación,8,AE.D.04,1
+25,PROF-DEMO-025,Tomás Gallego Ortega,Médico/a,6,AE.Q.11,1
+26,PROF-DEMO-026,Elena Quintana Rubio,Administrativo/a,10,AE.M.11,1
+27,PROF-DEMO-027,Inés Urbano Salvador,Codificador/a,7,AE.Q.06,1
+28,PROF-DEMO-028,Nerea Urbano Escudero,Médico/a,1,AP.09,1
+29,PROF-DEMO-029,Iván Aguirre Marín,Administrativo/a,5,AE.Q.11,1
+30,PROF-DEMO-030,Iván Ferrer Salvador,Administrativo/a,8,AP.08,1
+31,PROF-DEMO-031,Laura Navarro Herrero,Técnico/a de documentación,3,AE.M.02,1
+32,PROF-DEMO-032,Andrés Delgado Salvador,Codificador/a,6,AE.Q.06,1
+33,PROF-DEMO-033,Inés Quintana Rubio,Codificador/a,4,AP.09,1
+34,PROF-DEMO-034,Sara Escudero Lozano,Codificador/a,6,AE.M.17,1
+35,PROF-DEMO-035,Nerea Aguirre Blanco,Técnico/a de documentación,10,AE.M.05,1
+36,PROF-DEMO-036,Andrés Ferrer Ortega,Enfermero/a,2,AE.M.07,1
+37,PROF-DEMO-037,Paula Jiménez Herrero,Administrativo/a,2,AP.04,1
+38,PROF-DEMO-038,Lucas Salvador Vidal,Codificador/a,5,AE.M.04,1
+39,PROF-DEMO-039,Elena Blanco Urbano,Médico/a,2,AE.D.03,1
+40,PROF-DEMO-040,Carlos Lozano Escudero,Enfermero/a,6,AE.Q.14,1

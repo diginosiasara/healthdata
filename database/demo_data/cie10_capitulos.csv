@@ -1,0 +1,23 @@
+﻿capitulo;titulo_oficial;rango_codigos;version_clasificacion;nota_relacion_transversal
+1;Ciertas Enfermedades Infecciosas y Parasitarias;A00-B99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+2;Neoplasias;C00-D49;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+3;Enfermedades de la Sangre y Órganos Hematopoyéticos y Ciertos Trastornos que Afectan al Mecanismo Inmunológico;D50-D89;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+4;Enfermedades Endocrinas, Nutricionales y Metabólicas;E00-E89;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+5;Trastornos Mentales, del Comportamiento y del Desarrollo Neurológico;F01-F99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+6;Enfermedades del Sistema Nervioso;G00-G99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+7;Enfermedades del Ojo y sus Anexos;H00-H59;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+8;Enfermedades del Oído y de la Apófisis Mastoides;H60-H95;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+9;Enfermedades del Aparato Circulatorio;I00-I99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+10;Enfermedades del Aparato Respiratorio;J00-J99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+11;Enfermedades del Aparato Digestivo;K00-K95;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+12;Enfermedades de la Piel y del Tejido Subcutáneo;L00-L99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+13;Enfermedades del Aparato Musculoesquelético y del Tejido Conectivo;M00-M99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+14;Enfermedades del Aparato Genitourinario;N00-N99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+15;Embarazo, Parto y Puerperio;O00-O9A;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+16;Ciertas Afecciones Originadas en el Período Perinatal;P00-P96;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+17;Malformaciones Congénitas, Deformidades y Anomalías Cromosómicas;Q00-Q99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+18;Síntomas, Signos y Resultados Anormales de Pruebas Complementarias, no Clasificados Bajo Otro Concepto;R00-R99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;Todas las especialidades según el caso
+19;Lesiones Traumáticas, Envenenamientos y Otras Consecuencias de Causas Externas;S00-T88;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;Toxicología clínica (unidad de Urgencias Hospitalarias) y otras especialidades
+20;Causas Externas de Morbilidad;V00-Y99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;
+21;Factores que influyen en el Estado de Salud y Contacto con los Servicios Sanitarios;Z00-Z99;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;Atención Primaria y todas las especialidades
+22;Códigos para Propósitos Especiales;U00-U85;CIE-10-ES Diagnósticos 6.ª ed. enero 2026;Servicios que deban registrar los supuestos del capítulo

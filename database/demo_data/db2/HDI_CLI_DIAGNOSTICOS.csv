@@ -1,0 +1,1201 @@
+id,episodio_id,codigo_cie,descripcion,tipo,confianza,estado,version_clasificacion,ficticio
+1,1,F41.9,"Trastorno de ansiedad, no especificado",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+2,2,F32.A,"Depresión, no especificada",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+3,3,Z23,Contacto para vacunación,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+4,4,I50.9,"Insuficiencia cardiaca, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+5,5,L30.9,"Dermatitis, no especificada",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+6,6,I48.91,Fibrilación auricular no especificada,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+7,7,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+8,8,O80,Admisión para el parto a término no complicado,principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+9,9,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+10,10,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,92,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+11,11,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+12,12,L30.9,"Dermatitis, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+13,13,J45.909,"Asma no especificada, sin complicaciones",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+14,14,E66.9,"Obesidad, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+15,15,E03.9,"Hipotiroidismo, no especificado",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+16,16,R10.9,Dolor abdominal no especificado,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+17,17,N20.0,Cálculo del riñón,principal,85,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+18,18,I63.9,"Infarto cerebral, no especificado",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+19,19,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+20,20,D64.9,"Anemia, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+21,21,I63.9,"Infarto cerebral, no especificado",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+22,22,J20.9,"Bronquitis aguda, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+23,23,O80,Admisión para el parto a término no complicado,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+24,24,B34.9,"Infección viral, no especificada",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+25,25,M54.2,Cervicalgia,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+26,26,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+27,27,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+28,28,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+29,29,K35.80,Apendicitis aguda no especificada,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+30,30,R10.9,Dolor abdominal no especificado,principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+31,31,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+32,32,N18.9,"Enfermedad renal crónica, no especificada",principal,68,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+33,33,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+34,34,F32.A,"Depresión, no especificada",principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+35,35,L40.0,Psoriasis vulgar,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+36,36,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+37,37,L30.9,"Dermatitis, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+38,38,L40.0,Psoriasis vulgar,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+39,39,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+40,40,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+41,41,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+42,42,N20.0,Cálculo del riñón,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+43,43,D64.9,"Anemia, no especificada",principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+44,44,Z38.00,"Nacido vivo único, parto vaginal",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+45,45,J20.9,"Bronquitis aguda, no especificada",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+46,46,E78.5,"Hiperlipidemia, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+47,47,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+48,48,I48.91,Fibrilación auricular no especificada,principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+49,49,R51.9,"Cefalea, no especificada",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+50,50,M54.2,Cervicalgia,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+51,51,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,81,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+52,52,I50.9,"Insuficiencia cardiaca, no especificada",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+53,53,I10,Hipertensión esencial (primaria),principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+54,54,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+55,55,J20.9,"Bronquitis aguda, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+56,56,H25.9,"Catarata senil, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+57,57,L30.9,"Dermatitis, no especificada",principal,63,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+58,58,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+59,59,M17.0,"Artrosis primaria de rodilla, bilateral",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+60,60,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+61,61,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+62,62,M17.0,"Artrosis primaria de rodilla, bilateral",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+63,63,K35.80,Apendicitis aguda no especificada,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+64,64,I48.91,Fibrilación auricular no especificada,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+65,65,Z00.00,Contacto para reconocimiento médico general,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+66,66,R51.9,"Cefalea, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+67,67,M17.0,"Artrosis primaria de rodilla, bilateral",principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+68,68,J18.9,"Neumonía, microorganismo no especificado",principal,90,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+69,69,Z38.00,"Nacido vivo único, parto vaginal",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+70,70,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+71,71,D64.9,"Anemia, no especificada",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+72,72,E78.5,"Hiperlipidemia, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+73,73,M17.0,"Artrosis primaria de rodilla, bilateral",principal,82,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+74,74,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+75,75,J20.9,"Bronquitis aguda, no especificada",principal,94,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+76,76,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+77,77,F41.9,"Trastorno de ansiedad, no especificado",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+78,78,N20.0,Cálculo del riñón,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+79,79,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+80,80,R51.9,"Cefalea, no especificada",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+81,81,I50.9,"Insuficiencia cardiaca, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+82,82,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+83,83,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+84,84,L40.0,Psoriasis vulgar,principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+85,85,J45.909,"Asma no especificada, sin complicaciones",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+86,86,R51.9,"Cefalea, no especificada",principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+87,87,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+88,88,L40.0,Psoriasis vulgar,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+89,89,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+90,90,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+91,91,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+92,92,E66.9,"Obesidad, no especificada",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+93,93,R07.9,"Dolor torácico, no especificado",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+94,94,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+95,95,M17.0,"Artrosis primaria de rodilla, bilateral",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+96,96,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+97,97,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+98,98,K35.80,Apendicitis aguda no especificada,principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+99,99,R07.9,"Dolor torácico, no especificado",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+100,100,D64.9,"Anemia, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+101,101,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+102,102,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+103,103,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+104,104,R07.9,"Dolor torácico, no especificado",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+105,105,E66.9,"Obesidad, no especificada",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+106,106,J18.9,"Neumonía, microorganismo no especificado",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+107,107,E03.9,"Hipotiroidismo, no especificado",principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+108,108,K35.80,Apendicitis aguda no especificada,principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+109,109,N20.0,Cálculo del riñón,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+110,110,K35.80,Apendicitis aguda no especificada,principal,85,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+111,111,Z00.00,Contacto para reconocimiento médico general,principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+112,112,E78.5,"Hiperlipidemia, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+113,113,R07.9,"Dolor torácico, no especificado",principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+114,114,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+115,115,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+116,116,J18.9,"Neumonía, microorganismo no especificado",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+117,117,M54.2,Cervicalgia,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+118,118,N20.0,Cálculo del riñón,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+119,119,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+120,120,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+121,121,D64.9,"Anemia, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+122,122,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+123,123,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+124,124,L40.0,Psoriasis vulgar,principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+125,125,K35.80,Apendicitis aguda no especificada,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+126,126,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+127,127,F41.9,"Trastorno de ansiedad, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+128,128,Z38.00,"Nacido vivo único, parto vaginal",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+129,129,J20.9,"Bronquitis aguda, no especificada",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+130,130,R10.9,Dolor abdominal no especificado,principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+131,131,O80,Admisión para el parto a término no complicado,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+132,132,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+133,133,Z00.00,Contacto para reconocimiento médico general,principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+134,134,N20.0,Cálculo del riñón,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+135,135,R07.9,"Dolor torácico, no especificado",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+136,136,E03.9,"Hipotiroidismo, no especificado",principal,70,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+137,137,M54.2,Cervicalgia,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+138,138,B34.9,"Infección viral, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+139,139,J18.9,"Neumonía, microorganismo no especificado",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+140,140,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+141,141,L40.0,Psoriasis vulgar,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+142,142,Z23,Contacto para vacunación,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+143,143,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+144,144,N20.0,Cálculo del riñón,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+145,145,E66.9,"Obesidad, no especificada",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+146,146,J45.909,"Asma no especificada, sin complicaciones",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+147,147,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+148,148,R07.9,"Dolor torácico, no especificado",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+149,149,L40.0,Psoriasis vulgar,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+150,150,I63.9,"Infarto cerebral, no especificado",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+151,151,F32.A,"Depresión, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+152,152,N20.0,Cálculo del riñón,principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+153,153,M17.0,"Artrosis primaria de rodilla, bilateral",principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+154,154,Z00.00,Contacto para reconocimiento médico general,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+155,155,L40.0,Psoriasis vulgar,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+156,156,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+157,157,R07.9,"Dolor torácico, no especificado",principal,93,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+158,158,R07.9,"Dolor torácico, no especificado",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+159,159,J20.9,"Bronquitis aguda, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+160,160,Z00.00,Contacto para reconocimiento médico general,principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+161,161,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+162,162,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+163,163,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+164,164,O80,Admisión para el parto a término no complicado,principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+165,165,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+166,166,R10.9,Dolor abdominal no especificado,principal,92,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+167,167,N18.9,"Enfermedad renal crónica, no especificada",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+168,168,B34.9,"Infección viral, no especificada",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+169,169,L30.9,"Dermatitis, no especificada",principal,75,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+170,170,F32.A,"Depresión, no especificada",principal,98,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+171,171,M17.0,"Artrosis primaria de rodilla, bilateral",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+172,172,D64.9,"Anemia, no especificada",principal,76,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+173,173,D64.9,"Anemia, no especificada",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+174,174,L40.0,Psoriasis vulgar,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+175,175,Z23,Contacto para vacunación,principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+176,176,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+177,177,L30.9,"Dermatitis, no especificada",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+178,178,K35.80,Apendicitis aguda no especificada,principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+179,179,E78.5,"Hiperlipidemia, no especificada",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+180,180,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+181,181,J18.9,"Neumonía, microorganismo no especificado",principal,69,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+182,182,L40.0,Psoriasis vulgar,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+183,183,I50.9,"Insuficiencia cardiaca, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+184,184,L30.9,"Dermatitis, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+185,185,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+186,186,Z23,Contacto para vacunación,principal,73,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+187,187,H25.9,"Catarata senil, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+188,188,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+189,189,E66.9,"Obesidad, no especificada",principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+190,190,Z38.00,"Nacido vivo único, parto vaginal",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+191,191,Z23,Contacto para vacunación,principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+192,192,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,95,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+193,193,J18.9,"Neumonía, microorganismo no especificado",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+194,194,I10,Hipertensión esencial (primaria),principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+195,195,F41.9,"Trastorno de ansiedad, no especificado",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+196,196,N20.0,Cálculo del riñón,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+197,197,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+198,198,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+199,199,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+200,200,E66.9,"Obesidad, no especificada",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+201,201,R07.9,"Dolor torácico, no especificado",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+202,202,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+203,203,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+204,204,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+205,205,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+206,206,H25.9,"Catarata senil, no especificada",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+207,207,N18.9,"Enfermedad renal crónica, no especificada",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+208,208,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+209,209,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,83,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+210,210,I63.9,"Infarto cerebral, no especificado",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+211,211,F32.A,"Depresión, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+212,212,R10.9,Dolor abdominal no especificado,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+213,213,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+214,214,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+215,215,M54.2,Cervicalgia,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+216,216,I48.91,Fibrilación auricular no especificada,principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+217,217,I50.9,"Insuficiencia cardiaca, no especificada",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+218,218,R10.9,Dolor abdominal no especificado,principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+219,219,N18.9,"Enfermedad renal crónica, no especificada",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+220,220,I50.9,"Insuficiencia cardiaca, no especificada",principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+221,221,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+222,222,N18.9,"Enfermedad renal crónica, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+223,223,H25.9,"Catarata senil, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+224,224,N20.0,Cálculo del riñón,principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+225,225,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+226,226,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+227,227,M17.0,"Artrosis primaria de rodilla, bilateral",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+228,228,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+229,229,H25.9,"Catarata senil, no especificada",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+230,230,I10,Hipertensión esencial (primaria),principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+231,231,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+232,232,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+233,233,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+234,234,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+235,235,R51.9,"Cefalea, no especificada",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+236,236,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+237,237,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+238,238,R07.9,"Dolor torácico, no especificado",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+239,239,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+240,240,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+241,241,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+242,242,D64.9,"Anemia, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+243,243,E78.5,"Hiperlipidemia, no especificada",principal,81,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+244,244,I50.9,"Insuficiencia cardiaca, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+245,245,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+246,246,R07.9,"Dolor torácico, no especificado",principal,81,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+247,247,F41.9,"Trastorno de ansiedad, no especificado",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+248,248,H25.9,"Catarata senil, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+249,249,N18.9,"Enfermedad renal crónica, no especificada",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+250,250,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+251,251,Z23,Contacto para vacunación,principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+252,252,L40.0,Psoriasis vulgar,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+253,253,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+254,254,J20.9,"Bronquitis aguda, no especificada",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+255,255,I50.9,"Insuficiencia cardiaca, no especificada",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+256,256,O80,Admisión para el parto a término no complicado,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+257,257,I10,Hipertensión esencial (primaria),principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+258,258,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+259,259,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+260,260,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+261,261,N18.9,"Enfermedad renal crónica, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+262,262,R51.9,"Cefalea, no especificada",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+263,263,J20.9,"Bronquitis aguda, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+264,264,O80,Admisión para el parto a término no complicado,principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+265,265,R51.9,"Cefalea, no especificada",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+266,266,Z23,Contacto para vacunación,principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+267,267,E03.9,"Hipotiroidismo, no especificado",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+268,268,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+269,269,N20.0,Cálculo del riñón,principal,67,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+270,270,I63.9,"Infarto cerebral, no especificado",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+271,271,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+272,272,M17.0,"Artrosis primaria de rodilla, bilateral",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+273,273,J45.909,"Asma no especificada, sin complicaciones",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+274,274,Z23,Contacto para vacunación,principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+275,275,L40.0,Psoriasis vulgar,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+276,276,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+277,277,K35.80,Apendicitis aguda no especificada,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+278,278,H25.9,"Catarata senil, no especificada",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+279,279,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+280,280,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+281,281,M17.0,"Artrosis primaria de rodilla, bilateral",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+282,282,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+283,283,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+284,284,B34.9,"Infección viral, no especificada",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+285,285,M17.0,"Artrosis primaria de rodilla, bilateral",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+286,286,L30.9,"Dermatitis, no especificada",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+287,287,E66.9,"Obesidad, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+288,288,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+289,289,I10,Hipertensión esencial (primaria),principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+290,290,L40.0,Psoriasis vulgar,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+291,291,J20.9,"Bronquitis aguda, no especificada",principal,77,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+292,292,Z00.00,Contacto para reconocimiento médico general,principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+293,293,J45.909,"Asma no especificada, sin complicaciones",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+294,294,J45.909,"Asma no especificada, sin complicaciones",principal,67,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+295,295,Z00.00,Contacto para reconocimiento médico general,principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+296,296,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+297,297,O80,Admisión para el parto a término no complicado,principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+298,298,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+299,299,R10.9,Dolor abdominal no especificado,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+300,300,R07.9,"Dolor torácico, no especificado",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+301,301,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+302,302,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,63,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+303,303,R07.9,"Dolor torácico, no especificado",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+304,304,I10,Hipertensión esencial (primaria),principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+305,305,N20.0,Cálculo del riñón,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+306,306,R10.9,Dolor abdominal no especificado,principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+307,307,L40.0,Psoriasis vulgar,principal,91,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+308,308,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+309,309,R10.9,Dolor abdominal no especificado,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+310,310,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+311,311,Z38.00,"Nacido vivo único, parto vaginal",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+312,312,L40.0,Psoriasis vulgar,principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+313,313,Z23,Contacto para vacunación,principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+314,314,I50.9,"Insuficiencia cardiaca, no especificada",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+315,315,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+316,316,I10,Hipertensión esencial (primaria),principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+317,317,H25.9,"Catarata senil, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+318,318,B34.9,"Infección viral, no especificada",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+319,319,N20.0,Cálculo del riñón,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+320,320,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+321,321,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+322,322,E66.9,"Obesidad, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+323,323,M17.0,"Artrosis primaria de rodilla, bilateral",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+324,324,O80,Admisión para el parto a término no complicado,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+325,325,E78.5,"Hiperlipidemia, no especificada",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+326,326,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+327,327,J18.9,"Neumonía, microorganismo no especificado",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+328,328,L30.9,"Dermatitis, no especificada",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+329,329,Z23,Contacto para vacunación,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+330,330,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+331,331,N20.0,Cálculo del riñón,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+332,332,D64.9,"Anemia, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+333,333,E66.9,"Obesidad, no especificada",principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+334,334,J20.9,"Bronquitis aguda, no especificada",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+335,335,M54.2,Cervicalgia,principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+336,336,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+337,337,J45.909,"Asma no especificada, sin complicaciones",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+338,338,F32.A,"Depresión, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+339,339,L30.9,"Dermatitis, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+340,340,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+341,341,Z38.00,"Nacido vivo único, parto vaginal",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+342,342,E78.5,"Hiperlipidemia, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+343,343,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,66,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+344,344,E78.5,"Hiperlipidemia, no especificada",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+345,345,H25.9,"Catarata senil, no especificada",principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+346,346,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+347,347,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+348,348,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+349,349,I48.91,Fibrilación auricular no especificada,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+350,350,Z38.00,"Nacido vivo único, parto vaginal",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+351,351,R10.9,Dolor abdominal no especificado,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+352,352,K35.80,Apendicitis aguda no especificada,principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+353,353,Z23,Contacto para vacunación,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+354,354,J18.9,"Neumonía, microorganismo no especificado",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+355,355,M17.0,"Artrosis primaria de rodilla, bilateral",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+356,356,E03.9,"Hipotiroidismo, no especificado",principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+357,357,J18.9,"Neumonía, microorganismo no especificado",principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+358,358,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+359,359,H25.9,"Catarata senil, no especificada",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+360,360,M17.0,"Artrosis primaria de rodilla, bilateral",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+361,361,R07.9,"Dolor torácico, no especificado",principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+362,362,Z23,Contacto para vacunación,principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+363,363,J18.9,"Neumonía, microorganismo no especificado",principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+364,364,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+365,365,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+366,366,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+367,367,Z38.00,"Nacido vivo único, parto vaginal",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+368,368,F32.A,"Depresión, no especificada",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+369,369,E03.9,"Hipotiroidismo, no especificado",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+370,370,R07.9,"Dolor torácico, no especificado",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+371,371,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+372,372,I48.91,Fibrilación auricular no especificada,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+373,373,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+374,374,R51.9,"Cefalea, no especificada",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+375,375,B34.9,"Infección viral, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+376,376,I50.9,"Insuficiencia cardiaca, no especificada",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+377,377,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+378,378,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+379,379,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+380,380,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+381,381,I50.9,"Insuficiencia cardiaca, no especificada",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+382,382,I48.91,Fibrilación auricular no especificada,principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+383,383,R51.9,"Cefalea, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+384,384,M17.0,"Artrosis primaria de rodilla, bilateral",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+385,385,E66.9,"Obesidad, no especificada",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+386,386,E78.5,"Hiperlipidemia, no especificada",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+387,387,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+388,388,N18.9,"Enfermedad renal crónica, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+389,389,M54.2,Cervicalgia,principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+390,390,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+391,391,H25.9,"Catarata senil, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+392,392,N18.9,"Enfermedad renal crónica, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+393,393,F41.9,"Trastorno de ansiedad, no especificado",principal,68,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+394,394,R10.9,Dolor abdominal no especificado,principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+395,395,Z38.00,"Nacido vivo único, parto vaginal",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+396,396,I50.9,"Insuficiencia cardiaca, no especificada",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+397,397,K35.80,Apendicitis aguda no especificada,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+398,398,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,68,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+399,399,N18.9,"Enfermedad renal crónica, no especificada",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+400,400,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+401,401,F32.A,"Depresión, no especificada",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+402,402,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+403,403,K35.80,Apendicitis aguda no especificada,principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+404,404,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+405,405,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,60,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+406,406,I10,Hipertensión esencial (primaria),principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+407,407,B34.9,"Infección viral, no especificada",principal,72,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+408,408,Z38.00,"Nacido vivo único, parto vaginal",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+409,409,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+410,410,H25.9,"Catarata senil, no especificada",principal,79,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+411,411,L30.9,"Dermatitis, no especificada",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+412,412,R07.9,"Dolor torácico, no especificado",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+413,413,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+414,414,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+415,415,F32.A,"Depresión, no especificada",principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+416,416,Z23,Contacto para vacunación,principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+417,417,Z38.00,"Nacido vivo único, parto vaginal",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+418,418,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+419,419,M17.0,"Artrosis primaria de rodilla, bilateral",principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+420,420,N18.9,"Enfermedad renal crónica, no especificada",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+421,421,Z23,Contacto para vacunación,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+422,422,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+423,423,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+424,424,J20.9,"Bronquitis aguda, no especificada",principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+425,425,D64.9,"Anemia, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+426,426,R51.9,"Cefalea, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+427,427,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+428,428,Z23,Contacto para vacunación,principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+429,429,O80,Admisión para el parto a término no complicado,principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+430,430,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+431,431,J20.9,"Bronquitis aguda, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+432,432,R07.9,"Dolor torácico, no especificado",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+433,433,K35.80,Apendicitis aguda no especificada,principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+434,434,N20.0,Cálculo del riñón,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+435,435,E03.9,"Hipotiroidismo, no especificado",principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+436,436,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,78,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+437,437,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+438,438,L30.9,"Dermatitis, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+439,439,F41.9,"Trastorno de ansiedad, no especificado",principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+440,440,L40.0,Psoriasis vulgar,principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+441,441,Z00.00,Contacto para reconocimiento médico general,principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+442,442,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,69,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+443,443,L40.0,Psoriasis vulgar,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+444,444,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+445,445,E78.5,"Hiperlipidemia, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+446,446,I48.91,Fibrilación auricular no especificada,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+447,447,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+448,448,F32.A,"Depresión, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+449,449,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+450,450,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+451,451,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+452,452,K35.80,Apendicitis aguda no especificada,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+453,453,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+454,454,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+455,455,H25.9,"Catarata senil, no especificada",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+456,456,I63.9,"Infarto cerebral, no especificado",principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+457,457,R51.9,"Cefalea, no especificada",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+458,458,J18.9,"Neumonía, microorganismo no especificado",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+459,459,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+460,460,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+461,461,J18.9,"Neumonía, microorganismo no especificado",principal,93,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+462,462,Z38.00,"Nacido vivo único, parto vaginal",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+463,463,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+464,464,F41.9,"Trastorno de ansiedad, no especificado",principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+465,465,J20.9,"Bronquitis aguda, no especificada",principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+466,466,E03.9,"Hipotiroidismo, no especificado",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+467,467,M17.0,"Artrosis primaria de rodilla, bilateral",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+468,468,M17.0,"Artrosis primaria de rodilla, bilateral",principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+469,469,I48.91,Fibrilación auricular no especificada,principal,82,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+470,470,F32.A,"Depresión, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+471,471,I50.9,"Insuficiencia cardiaca, no especificada",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+472,472,R10.9,Dolor abdominal no especificado,principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+473,473,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+474,474,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+475,475,Z23,Contacto para vacunación,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+476,476,H25.9,"Catarata senil, no especificada",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+477,477,K35.80,Apendicitis aguda no especificada,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+478,478,E66.9,"Obesidad, no especificada",principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+479,479,B34.9,"Infección viral, no especificada",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+480,480,R10.9,Dolor abdominal no especificado,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+481,481,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+482,482,J20.9,"Bronquitis aguda, no especificada",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+483,483,Z00.00,Contacto para reconocimiento médico general,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+484,484,K35.80,Apendicitis aguda no especificada,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+485,485,R07.9,"Dolor torácico, no especificado",principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+486,486,F41.9,"Trastorno de ansiedad, no especificado",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+487,487,O80,Admisión para el parto a término no complicado,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+488,488,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,69,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+489,489,Z00.00,Contacto para reconocimiento médico general,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+490,490,E78.5,"Hiperlipidemia, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+491,491,I48.91,Fibrilación auricular no especificada,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+492,492,L40.0,Psoriasis vulgar,principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+493,493,J18.9,"Neumonía, microorganismo no especificado",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+494,494,Z00.00,Contacto para reconocimiento médico general,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+495,495,M17.0,"Artrosis primaria de rodilla, bilateral",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+496,496,L40.0,Psoriasis vulgar,principal,96,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+497,497,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+498,498,H25.9,"Catarata senil, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+499,499,K35.80,Apendicitis aguda no especificada,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+500,500,I10,Hipertensión esencial (primaria),principal,70,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+501,501,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+502,502,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+503,503,R10.9,Dolor abdominal no especificado,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+504,504,I50.9,"Insuficiencia cardiaca, no especificada",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+505,505,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,76,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+506,506,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+507,507,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+508,508,E78.5,"Hiperlipidemia, no especificada",principal,91,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+509,509,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+510,510,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+511,511,M17.0,"Artrosis primaria de rodilla, bilateral",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+512,512,E78.5,"Hiperlipidemia, no especificada",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+513,513,L40.0,Psoriasis vulgar,principal,97,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+514,514,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+515,515,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+516,516,E66.9,"Obesidad, no especificada",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+517,517,B34.9,"Infección viral, no especificada",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+518,518,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+519,519,I48.91,Fibrilación auricular no especificada,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+520,520,N20.0,Cálculo del riñón,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+521,521,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+522,522,N20.0,Cálculo del riñón,principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+523,523,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+524,524,O80,Admisión para el parto a término no complicado,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+525,525,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+526,526,F41.9,"Trastorno de ansiedad, no especificado",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+527,527,B34.9,"Infección viral, no especificada",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+528,528,L30.9,"Dermatitis, no especificada",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+529,529,I63.9,"Infarto cerebral, no especificado",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+530,530,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+531,531,I50.9,"Insuficiencia cardiaca, no especificada",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+532,532,J18.9,"Neumonía, microorganismo no especificado",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+533,533,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+534,534,K35.80,Apendicitis aguda no especificada,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+535,535,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+536,536,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+537,537,I48.91,Fibrilación auricular no especificada,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+538,538,I10,Hipertensión esencial (primaria),principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+539,539,I50.9,"Insuficiencia cardiaca, no especificada",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+540,540,N20.0,Cálculo del riñón,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+541,541,H25.9,"Catarata senil, no especificada",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+542,542,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+543,543,L30.9,"Dermatitis, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+544,544,N20.0,Cálculo del riñón,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+545,545,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+546,546,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+547,547,L40.0,Psoriasis vulgar,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+548,548,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+549,549,J18.9,"Neumonía, microorganismo no especificado",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+550,550,J45.909,"Asma no especificada, sin complicaciones",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+551,551,Z00.00,Contacto para reconocimiento médico general,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+552,552,K35.80,Apendicitis aguda no especificada,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+553,553,J20.9,"Bronquitis aguda, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+554,554,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+555,555,I63.9,"Infarto cerebral, no especificado",principal,84,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+556,556,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+557,557,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+558,558,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+559,559,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+560,560,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+561,561,D64.9,"Anemia, no especificada",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+562,562,L40.0,Psoriasis vulgar,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+563,563,J20.9,"Bronquitis aguda, no especificada",principal,84,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+564,564,J18.9,"Neumonía, microorganismo no especificado",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+565,565,D64.9,"Anemia, no especificada",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+566,566,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,94,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+567,567,R51.9,"Cefalea, no especificada",principal,97,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+568,568,L40.0,Psoriasis vulgar,principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+569,569,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+570,570,R51.9,"Cefalea, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+571,571,R07.9,"Dolor torácico, no especificado",principal,80,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+572,572,Z00.00,Contacto para reconocimiento médico general,principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+573,573,E78.5,"Hiperlipidemia, no especificada",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+574,574,Z23,Contacto para vacunación,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+575,575,D64.9,"Anemia, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+576,576,F32.A,"Depresión, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+577,577,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+578,578,F41.9,"Trastorno de ansiedad, no especificado",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+579,579,E66.9,"Obesidad, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+580,580,N20.0,Cálculo del riñón,principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+581,581,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+582,582,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+583,583,F41.9,"Trastorno de ansiedad, no especificado",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+584,584,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+585,585,I63.9,"Infarto cerebral, no especificado",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+586,586,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,63,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+587,587,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,95,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+588,588,N20.0,Cálculo del riñón,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+589,589,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+590,590,D64.9,"Anemia, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+591,591,H25.9,"Catarata senil, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+592,592,I63.9,"Infarto cerebral, no especificado",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+593,593,R10.9,Dolor abdominal no especificado,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+594,594,L30.9,"Dermatitis, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+595,595,I50.9,"Insuficiencia cardiaca, no especificada",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+596,596,D64.9,"Anemia, no especificada",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+597,597,Z38.00,"Nacido vivo único, parto vaginal",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+598,598,R51.9,"Cefalea, no especificada",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+599,599,Z00.00,Contacto para reconocimiento médico general,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+600,600,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+601,601,I63.9,"Infarto cerebral, no especificado",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+602,602,Z00.00,Contacto para reconocimiento médico general,principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+603,603,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+604,604,I10,Hipertensión esencial (primaria),principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+605,605,H25.9,"Catarata senil, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+606,606,R10.9,Dolor abdominal no especificado,principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+607,607,I48.91,Fibrilación auricular no especificada,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+608,608,E66.9,"Obesidad, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+609,609,R51.9,"Cefalea, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+610,610,B34.9,"Infección viral, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+611,611,J20.9,"Bronquitis aguda, no especificada",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+612,612,L40.0,Psoriasis vulgar,principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+613,613,D64.9,"Anemia, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+614,614,R10.9,Dolor abdominal no especificado,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+615,615,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+616,616,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,83,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+617,617,E78.5,"Hiperlipidemia, no especificada",principal,86,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+618,618,M54.2,Cervicalgia,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+619,619,E78.5,"Hiperlipidemia, no especificada",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+620,620,Z23,Contacto para vacunación,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+621,621,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+622,622,L30.9,"Dermatitis, no especificada",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+623,623,M17.0,"Artrosis primaria de rodilla, bilateral",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+624,624,K35.80,Apendicitis aguda no especificada,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+625,625,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+626,626,N18.9,"Enfermedad renal crónica, no especificada",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+627,627,J18.9,"Neumonía, microorganismo no especificado",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+628,628,M17.0,"Artrosis primaria de rodilla, bilateral",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+629,629,E03.9,"Hipotiroidismo, no especificado",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+630,630,M54.2,Cervicalgia,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+631,631,E78.5,"Hiperlipidemia, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+632,632,K35.80,Apendicitis aguda no especificada,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+633,633,J18.9,"Neumonía, microorganismo no especificado",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+634,634,E03.9,"Hipotiroidismo, no especificado",principal,75,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+635,635,I48.91,Fibrilación auricular no especificada,principal,91,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+636,636,Z23,Contacto para vacunación,principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+637,637,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+638,638,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+639,639,L30.9,"Dermatitis, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+640,640,J18.9,"Neumonía, microorganismo no especificado",principal,69,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+641,641,R07.9,"Dolor torácico, no especificado",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+642,642,Z00.00,Contacto para reconocimiento médico general,principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+643,643,J20.9,"Bronquitis aguda, no especificada",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+644,644,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+645,645,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+646,646,N20.0,Cálculo del riñón,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+647,647,I48.91,Fibrilación auricular no especificada,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+648,648,E03.9,"Hipotiroidismo, no especificado",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+649,649,O80,Admisión para el parto a término no complicado,principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+650,650,I63.9,"Infarto cerebral, no especificado",principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+651,651,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+652,652,E03.9,"Hipotiroidismo, no especificado",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+653,653,N20.0,Cálculo del riñón,principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+654,654,E66.9,"Obesidad, no especificada",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+655,655,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+656,656,E78.5,"Hiperlipidemia, no especificada",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+657,657,E78.5,"Hiperlipidemia, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+658,658,R07.9,"Dolor torácico, no especificado",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+659,659,E78.5,"Hiperlipidemia, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+660,660,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+661,661,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+662,662,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+663,663,O80,Admisión para el parto a término no complicado,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+664,664,H25.9,"Catarata senil, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+665,665,I48.91,Fibrilación auricular no especificada,principal,86,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+666,666,Z00.00,Contacto para reconocimiento médico general,principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+667,667,L40.0,Psoriasis vulgar,principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+668,668,E78.5,"Hiperlipidemia, no especificada",principal,96,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+669,669,I63.9,"Infarto cerebral, no especificado",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+670,670,Z38.00,"Nacido vivo único, parto vaginal",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+671,671,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+672,672,Z00.00,Contacto para reconocimiento médico general,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+673,673,Z23,Contacto para vacunación,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+674,674,Z00.00,Contacto para reconocimiento médico general,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+675,675,J20.9,"Bronquitis aguda, no especificada",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+676,676,F32.A,"Depresión, no especificada",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+677,677,J45.909,"Asma no especificada, sin complicaciones",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+678,678,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+679,679,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+680,680,M54.2,Cervicalgia,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+681,681,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+682,682,J45.909,"Asma no especificada, sin complicaciones",principal,63,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+683,683,K35.80,Apendicitis aguda no especificada,principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+684,684,D64.9,"Anemia, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+685,685,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+686,686,R51.9,"Cefalea, no especificada",principal,98,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+687,687,R51.9,"Cefalea, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+688,688,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+689,689,F41.9,"Trastorno de ansiedad, no especificado",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+690,690,E66.9,"Obesidad, no especificada",principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+691,691,Z38.00,"Nacido vivo único, parto vaginal",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+692,692,D64.9,"Anemia, no especificada",principal,83,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+693,693,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+694,694,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+695,695,I48.91,Fibrilación auricular no especificada,principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+696,696,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,72,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+697,697,F32.A,"Depresión, no especificada",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+698,698,E78.5,"Hiperlipidemia, no especificada",principal,62,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+699,699,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+700,700,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+701,701,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,84,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+702,702,I10,Hipertensión esencial (primaria),principal,66,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+703,703,R10.9,Dolor abdominal no especificado,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+704,704,O80,Admisión para el parto a término no complicado,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+705,705,J20.9,"Bronquitis aguda, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+706,706,J20.9,"Bronquitis aguda, no especificada",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+707,707,F41.9,"Trastorno de ansiedad, no especificado",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+708,708,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,72,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+709,709,E66.9,"Obesidad, no especificada",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+710,710,E78.5,"Hiperlipidemia, no especificada",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+711,711,E78.5,"Hiperlipidemia, no especificada",principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+712,712,M54.2,Cervicalgia,principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+713,713,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+714,714,J45.909,"Asma no especificada, sin complicaciones",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+715,715,J20.9,"Bronquitis aguda, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+716,716,L30.9,"Dermatitis, no especificada",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+717,717,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+718,718,Z23,Contacto para vacunación,principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+719,719,H25.9,"Catarata senil, no especificada",principal,70,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+720,720,J45.909,"Asma no especificada, sin complicaciones",principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+721,721,L40.0,Psoriasis vulgar,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+722,722,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+723,723,E78.5,"Hiperlipidemia, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+724,724,R07.9,"Dolor torácico, no especificado",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+725,725,E78.5,"Hiperlipidemia, no especificada",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+726,726,E03.9,"Hipotiroidismo, no especificado",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+727,727,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+728,728,I50.9,"Insuficiencia cardiaca, no especificada",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+729,729,N18.9,"Enfermedad renal crónica, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+730,730,L30.9,"Dermatitis, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+731,731,E78.5,"Hiperlipidemia, no especificada",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+732,732,H25.9,"Catarata senil, no especificada",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+733,733,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+734,734,I48.91,Fibrilación auricular no especificada,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+735,735,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+736,736,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+737,737,H25.9,"Catarata senil, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+738,738,J20.9,"Bronquitis aguda, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+739,739,D64.9,"Anemia, no especificada",principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+740,740,I48.91,Fibrilación auricular no especificada,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+741,741,B34.9,"Infección viral, no especificada",principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+742,742,F41.9,"Trastorno de ansiedad, no especificado",principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+743,743,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+744,744,J20.9,"Bronquitis aguda, no especificada",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+745,745,L40.0,Psoriasis vulgar,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+746,746,R10.9,Dolor abdominal no especificado,principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+747,747,Z00.00,Contacto para reconocimiento médico general,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+748,748,K35.80,Apendicitis aguda no especificada,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+749,749,J45.909,"Asma no especificada, sin complicaciones",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+750,750,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+751,751,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+752,752,J45.909,"Asma no especificada, sin complicaciones",principal,96,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+753,753,I63.9,"Infarto cerebral, no especificado",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+754,754,E03.9,"Hipotiroidismo, no especificado",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+755,755,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+756,756,B34.9,"Infección viral, no especificada",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+757,757,F32.A,"Depresión, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+758,758,I48.91,Fibrilación auricular no especificada,principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+759,759,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+760,760,Z38.00,"Nacido vivo único, parto vaginal",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+761,761,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+762,762,J20.9,"Bronquitis aguda, no especificada",principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+763,763,R10.9,Dolor abdominal no especificado,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+764,764,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+765,765,I48.91,Fibrilación auricular no especificada,principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+766,766,E66.9,"Obesidad, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+767,767,F41.9,"Trastorno de ansiedad, no especificado",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+768,768,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+769,769,I63.9,"Infarto cerebral, no especificado",principal,65,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+770,770,L30.9,"Dermatitis, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+771,771,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+772,772,I48.91,Fibrilación auricular no especificada,principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+773,773,N20.0,Cálculo del riñón,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+774,774,J18.9,"Neumonía, microorganismo no especificado",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+775,775,I63.9,"Infarto cerebral, no especificado",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+776,776,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+777,777,J45.909,"Asma no especificada, sin complicaciones",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+778,778,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,95,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+779,779,O80,Admisión para el parto a término no complicado,principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+780,780,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+781,781,F32.A,"Depresión, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+782,782,Z23,Contacto para vacunación,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+783,783,Z23,Contacto para vacunación,principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+784,784,R07.9,"Dolor torácico, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+785,785,M54.2,Cervicalgia,principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+786,786,J20.9,"Bronquitis aguda, no especificada",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+787,787,B34.9,"Infección viral, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+788,788,Z23,Contacto para vacunación,principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+789,789,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+790,790,N20.0,Cálculo del riñón,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+791,791,I63.9,"Infarto cerebral, no especificado",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+792,792,N18.9,"Enfermedad renal crónica, no especificada",principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+793,793,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+794,794,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+795,795,L30.9,"Dermatitis, no especificada",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+796,796,R10.9,Dolor abdominal no especificado,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+797,797,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+798,798,I48.91,Fibrilación auricular no especificada,principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+799,799,R07.9,"Dolor torácico, no especificado",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+800,800,R10.9,Dolor abdominal no especificado,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+801,801,N18.9,"Enfermedad renal crónica, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+802,802,E03.9,"Hipotiroidismo, no especificado",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+803,803,H25.9,"Catarata senil, no especificada",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+804,804,D64.9,"Anemia, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+805,805,R51.9,"Cefalea, no especificada",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+806,806,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,93,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+807,807,N20.0,Cálculo del riñón,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+808,808,R51.9,"Cefalea, no especificada",principal,97,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+809,809,L30.9,"Dermatitis, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+810,810,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+811,811,B34.9,"Infección viral, no especificada",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+812,812,M54.2,Cervicalgia,principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+813,813,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+814,814,Z00.00,Contacto para reconocimiento médico general,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+815,815,Z38.00,"Nacido vivo único, parto vaginal",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+816,816,R51.9,"Cefalea, no especificada",principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+817,817,N20.0,Cálculo del riñón,principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+818,818,J18.9,"Neumonía, microorganismo no especificado",principal,60,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+819,819,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+820,820,H25.9,"Catarata senil, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+821,821,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+822,822,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+823,823,E66.9,"Obesidad, no especificada",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+824,824,E78.5,"Hiperlipidemia, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+825,825,J18.9,"Neumonía, microorganismo no especificado",principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+826,826,O80,Admisión para el parto a término no complicado,principal,84,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+827,827,I63.9,"Infarto cerebral, no especificado",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+828,828,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+829,829,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+830,830,Z00.00,Contacto para reconocimiento médico general,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+831,831,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+832,832,L30.9,"Dermatitis, no especificada",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+833,833,Z38.00,"Nacido vivo único, parto vaginal",principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+834,834,L40.0,Psoriasis vulgar,principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+835,835,D64.9,"Anemia, no especificada",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+836,836,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+837,837,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+838,838,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+839,839,I10,Hipertensión esencial (primaria),principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+840,840,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+841,841,D64.9,"Anemia, no especificada",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+842,842,Z23,Contacto para vacunación,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+843,843,M54.2,Cervicalgia,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+844,844,O80,Admisión para el parto a término no complicado,principal,78,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+845,845,Z00.00,Contacto para reconocimiento médico general,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+846,846,K35.80,Apendicitis aguda no especificada,principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+847,847,I10,Hipertensión esencial (primaria),principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+848,848,F32.A,"Depresión, no especificada",principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+849,849,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+850,850,B34.9,"Infección viral, no especificada",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+851,851,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+852,852,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+853,853,E78.5,"Hiperlipidemia, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+854,854,E66.9,"Obesidad, no especificada",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+855,855,Z38.00,"Nacido vivo único, parto vaginal",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+856,856,I48.91,Fibrilación auricular no especificada,principal,69,Validado,CIE-10-ES 6.ª ed. 2026,1
+857,857,O80,Admisión para el parto a término no complicado,principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+858,858,F41.9,"Trastorno de ansiedad, no especificado",principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+859,859,K35.80,Apendicitis aguda no especificada,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+860,860,E66.9,"Obesidad, no especificada",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+861,861,M54.2,Cervicalgia,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+862,862,I48.91,Fibrilación auricular no especificada,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+863,863,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+864,864,O80,Admisión para el parto a término no complicado,principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+865,865,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+866,866,F32.A,"Depresión, no especificada",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+867,867,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+868,868,N18.9,"Enfermedad renal crónica, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+869,869,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+870,870,I63.9,"Infarto cerebral, no especificado",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+871,871,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+872,872,I63.9,"Infarto cerebral, no especificado",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+873,873,F32.A,"Depresión, no especificada",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+874,874,K35.80,Apendicitis aguda no especificada,principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+875,875,B34.9,"Infección viral, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+876,876,E03.9,"Hipotiroidismo, no especificado",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+877,877,I50.9,"Insuficiencia cardiaca, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+878,878,Z38.00,"Nacido vivo único, parto vaginal",principal,81,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+879,879,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+880,880,N18.9,"Enfermedad renal crónica, no especificada",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+881,881,J20.9,"Bronquitis aguda, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+882,882,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+883,883,E66.9,"Obesidad, no especificada",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+884,884,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+885,885,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+886,886,Z23,Contacto para vacunación,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+887,887,Z00.00,Contacto para reconocimiento médico general,principal,87,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+888,888,N20.0,Cálculo del riñón,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+889,889,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+890,890,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+891,891,Z23,Contacto para vacunación,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+892,892,Z23,Contacto para vacunación,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+893,893,L40.0,Psoriasis vulgar,principal,88,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+894,894,M17.0,"Artrosis primaria de rodilla, bilateral",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+895,895,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+896,896,I48.91,Fibrilación auricular no especificada,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+897,897,J45.909,"Asma no especificada, sin complicaciones",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+898,898,J20.9,"Bronquitis aguda, no especificada",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+899,899,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+900,900,I48.91,Fibrilación auricular no especificada,principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+901,901,E03.9,"Hipotiroidismo, no especificado",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+902,902,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+903,903,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+904,904,D64.9,"Anemia, no especificada",principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+905,905,I48.91,Fibrilación auricular no especificada,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+906,906,H25.9,"Catarata senil, no especificada",principal,98,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+907,907,K35.80,Apendicitis aguda no especificada,principal,97,Validado,CIE-10-ES 6.ª ed. 2026,1
+908,908,I50.9,"Insuficiencia cardiaca, no especificada",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+909,909,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+910,910,N20.0,Cálculo del riñón,principal,80,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+911,911,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+912,912,E66.9,"Obesidad, no especificada",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+913,913,E78.5,"Hiperlipidemia, no especificada",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+914,914,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+915,915,Z23,Contacto para vacunación,principal,82,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+916,916,J20.9,"Bronquitis aguda, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+917,917,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+918,918,M17.0,"Artrosis primaria de rodilla, bilateral",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+919,919,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+920,920,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+921,921,B34.9,"Infección viral, no especificada",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+922,922,N20.0,Cálculo del riñón,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+923,923,I50.9,"Insuficiencia cardiaca, no especificada",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+924,924,I50.9,"Insuficiencia cardiaca, no especificada",principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+925,925,F41.9,"Trastorno de ansiedad, no especificado",principal,76,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+926,926,D64.9,"Anemia, no especificada",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+927,927,K35.80,Apendicitis aguda no especificada,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+928,928,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+929,929,F32.A,"Depresión, no especificada",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+930,930,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,94,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+931,931,R07.9,"Dolor torácico, no especificado",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+932,932,Z23,Contacto para vacunación,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+933,933,F32.A,"Depresión, no especificada",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+934,934,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+935,935,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+936,936,I63.9,"Infarto cerebral, no especificado",principal,85,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+937,937,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+938,938,I48.91,Fibrilación auricular no especificada,principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+939,939,I48.91,Fibrilación auricular no especificada,principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+940,940,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+941,941,L40.0,Psoriasis vulgar,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+942,942,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+943,943,L40.0,Psoriasis vulgar,principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+944,944,R07.9,"Dolor torácico, no especificado",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+945,945,Z38.00,"Nacido vivo único, parto vaginal",principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+946,946,F32.A,"Depresión, no especificada",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+947,947,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+948,948,F41.9,"Trastorno de ansiedad, no especificado",principal,73,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+949,949,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+950,950,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+951,951,J20.9,"Bronquitis aguda, no especificada",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+952,952,J20.9,"Bronquitis aguda, no especificada",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+953,953,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+954,954,Z23,Contacto para vacunación,principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+955,955,E78.5,"Hiperlipidemia, no especificada",principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+956,956,K35.80,Apendicitis aguda no especificada,principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+957,957,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+958,958,Z38.00,"Nacido vivo único, parto vaginal",principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+959,959,R51.9,"Cefalea, no especificada",principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+960,960,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+961,961,I10,Hipertensión esencial (primaria),principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+962,962,J18.9,"Neumonía, microorganismo no especificado",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+963,963,R51.9,"Cefalea, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+964,964,I63.9,"Infarto cerebral, no especificado",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+965,965,R51.9,"Cefalea, no especificada",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+966,966,F32.A,"Depresión, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+967,967,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+968,968,J18.9,"Neumonía, microorganismo no especificado",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+969,969,K35.80,Apendicitis aguda no especificada,principal,65,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+970,970,F32.A,"Depresión, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+971,971,I63.9,"Infarto cerebral, no especificado",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+972,972,N20.0,Cálculo del riñón,principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+973,973,R10.9,Dolor abdominal no especificado,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+974,974,K35.80,Apendicitis aguda no especificada,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+975,975,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+976,976,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+977,977,R10.9,Dolor abdominal no especificado,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+978,978,F41.9,"Trastorno de ansiedad, no especificado",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+979,979,I50.9,"Insuficiencia cardiaca, no especificada",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+980,980,R07.9,"Dolor torácico, no especificado",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+981,981,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+982,982,M17.0,"Artrosis primaria de rodilla, bilateral",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+983,983,B34.9,"Infección viral, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+984,984,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,91,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+985,985,Z00.00,Contacto para reconocimiento médico general,principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+986,986,Z00.00,Contacto para reconocimiento médico general,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+987,987,I48.91,Fibrilación auricular no especificada,principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+988,988,R10.9,Dolor abdominal no especificado,principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+989,989,Z23,Contacto para vacunación,principal,88,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+990,990,R10.9,Dolor abdominal no especificado,principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+991,991,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,93,Validado,CIE-10-ES 6.ª ed. 2026,1
+992,992,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,78,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+993,993,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+994,994,I10,Hipertensión esencial (primaria),principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+995,995,H25.9,"Catarata senil, no especificada",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+996,996,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+997,997,K35.80,Apendicitis aguda no especificada,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+998,998,M17.0,"Artrosis primaria de rodilla, bilateral",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+999,999,Z23,Contacto para vacunación,principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+1000,1000,I10,Hipertensión esencial (primaria),principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1001,1001,I50.9,"Insuficiencia cardiaca, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1002,1002,J45.909,"Asma no especificada, sin complicaciones",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+1003,1003,Z23,Contacto para vacunación,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1004,1004,J20.9,"Bronquitis aguda, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+1005,1005,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1006,1006,K35.80,Apendicitis aguda no especificada,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1007,1007,F32.A,"Depresión, no especificada",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1008,1008,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+1009,1009,R10.9,Dolor abdominal no especificado,principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1010,1010,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+1011,1011,J20.9,"Bronquitis aguda, no especificada",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1012,1012,H25.9,"Catarata senil, no especificada",principal,82,Validado,CIE-10-ES 6.ª ed. 2026,1
+1013,1013,M17.0,"Artrosis primaria de rodilla, bilateral",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+1014,1014,J18.9,"Neumonía, microorganismo no especificado",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+1015,1015,I10,Hipertensión esencial (primaria),principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+1016,1016,F41.9,"Trastorno de ansiedad, no especificado",principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1017,1017,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+1018,1018,D64.9,"Anemia, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1019,1019,N18.9,"Enfermedad renal crónica, no especificada",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+1020,1020,R07.9,"Dolor torácico, no especificado",principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1021,1021,J20.9,"Bronquitis aguda, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+1022,1022,E66.9,"Obesidad, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1023,1023,I50.9,"Insuficiencia cardiaca, no especificada",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1024,1024,B34.9,"Infección viral, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1025,1025,B34.9,"Infección viral, no especificada",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1026,1026,F41.9,"Trastorno de ansiedad, no especificado",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1027,1027,I50.9,"Insuficiencia cardiaca, no especificada",principal,92,Validado,CIE-10-ES 6.ª ed. 2026,1
+1028,1028,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+1029,1029,E03.9,"Hipotiroidismo, no especificado",principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1030,1030,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+1031,1031,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1032,1032,N18.9,"Enfermedad renal crónica, no especificada",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+1033,1033,J45.909,"Asma no especificada, sin complicaciones",principal,97,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1034,1034,J20.9,"Bronquitis aguda, no especificada",principal,62,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1035,1035,Z38.00,"Nacido vivo único, parto vaginal",principal,90,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1036,1036,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1037,1037,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1038,1038,Z38.00,"Nacido vivo único, parto vaginal",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1039,1039,H25.9,"Catarata senil, no especificada",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+1040,1040,F32.A,"Depresión, no especificada",principal,66,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1041,1041,N20.0,Cálculo del riñón,principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+1042,1042,I10,Hipertensión esencial (primaria),principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1043,1043,K35.80,Apendicitis aguda no especificada,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1044,1044,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+1045,1045,R07.9,"Dolor torácico, no especificado",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+1046,1046,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+1047,1047,B34.9,"Infección viral, no especificada",principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+1048,1048,M54.2,Cervicalgia,principal,89,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1049,1049,J20.9,"Bronquitis aguda, no especificada",principal,67,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1050,1050,J18.9,"Neumonía, microorganismo no especificado",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+1051,1051,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,79,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1052,1052,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,66,Validado,CIE-10-ES 6.ª ed. 2026,1
+1053,1053,J20.9,"Bronquitis aguda, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1054,1054,Z38.00,"Nacido vivo único, parto vaginal",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1055,1055,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+1056,1056,E66.9,"Obesidad, no especificada",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1057,1057,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1058,1058,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,90,Validado,CIE-10-ES 6.ª ed. 2026,1
+1059,1059,K35.80,Apendicitis aguda no especificada,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1060,1060,F41.9,"Trastorno de ansiedad, no especificado",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+1061,1061,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,74,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1062,1062,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1063,1063,M54.2,Cervicalgia,principal,60,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1064,1064,R07.9,"Dolor torácico, no especificado",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+1065,1065,N20.0,Cálculo del riñón,principal,87,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1066,1066,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+1067,1067,N18.9,"Enfermedad renal crónica, no especificada",principal,76,Validado,CIE-10-ES 6.ª ed. 2026,1
+1068,1068,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+1069,1069,I10,Hipertensión esencial (primaria),principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1070,1070,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1071,1071,E03.9,"Hipotiroidismo, no especificado",principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+1072,1072,D64.9,"Anemia, no especificada",principal,65,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1073,1073,L40.0,Psoriasis vulgar,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1074,1074,G43.909,"Migraña, no especificada, no intratable, sin estatus migrañoso",principal,72,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1075,1075,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1076,1076,Z38.00,"Nacido vivo único, parto vaginal",principal,61,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1077,1077,L40.0,Psoriasis vulgar,principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1078,1078,F32.A,"Depresión, no especificada",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1079,1079,H25.9,"Catarata senil, no especificada",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+1080,1080,B34.9,"Infección viral, no especificada",principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+1081,1081,J20.9,"Bronquitis aguda, no especificada",principal,71,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1082,1082,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,81,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1083,1083,N20.0,Cálculo del riñón,principal,61,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1084,1084,L30.9,"Dermatitis, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1085,1085,J20.9,"Bronquitis aguda, no especificada",principal,93,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1086,1086,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+1087,1087,D64.9,"Anemia, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+1088,1088,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1089,1089,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+1090,1090,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,83,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1091,1091,D64.9,"Anemia, no especificada",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+1092,1092,F41.9,"Trastorno de ansiedad, no especificado",principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+1093,1093,I10,Hipertensión esencial (primaria),principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1094,1094,Z38.00,"Nacido vivo único, parto vaginal",principal,71,Validado,CIE-10-ES 6.ª ed. 2026,1
+1095,1095,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+1096,1096,L30.9,"Dermatitis, no especificada",principal,66,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1097,1097,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1098,1098,E66.9,"Obesidad, no especificada",principal,79,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1099,1099,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1100,1100,E78.5,"Hiperlipidemia, no especificada",principal,84,Validado,CIE-10-ES 6.ª ed. 2026,1
+1101,1101,L30.9,"Dermatitis, no especificada",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1102,1102,Z23,Contacto para vacunación,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+1103,1103,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,66,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1104,1104,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,60,Validado,CIE-10-ES 6.ª ed. 2026,1
+1105,1105,Z38.00,"Nacido vivo único, parto vaginal",principal,89,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1106,1106,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1107,1107,M17.0,"Artrosis primaria de rodilla, bilateral",principal,68,Validado,CIE-10-ES 6.ª ed. 2026,1
+1108,1108,K80.20,Cálculo de vesícula biliar sin colecistitis sin obstrucción,principal,61,Validado,CIE-10-ES 6.ª ed. 2026,1
+1109,1109,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1110,1110,D64.9,"Anemia, no especificada",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1111,1111,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,64,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1112,1112,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,74,Validado,CIE-10-ES 6.ª ed. 2026,1
+1113,1113,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+1114,1114,R07.9,"Dolor torácico, no especificado",principal,98,Validado,CIE-10-ES 6.ª ed. 2026,1
+1115,1115,I48.91,Fibrilación auricular no especificada,principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+1116,1116,F41.9,"Trastorno de ansiedad, no especificado",principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+1117,1117,N20.0,Cálculo del riñón,principal,67,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1118,1118,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1119,1119,Z00.00,Contacto para reconocimiento médico general,principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+1120,1120,B34.9,"Infección viral, no especificada",principal,84,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1121,1121,D64.9,"Anemia, no especificada",principal,88,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1122,1122,F32.A,"Depresión, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+1123,1123,H25.9,"Catarata senil, no especificada",principal,92,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1124,1124,I48.91,Fibrilación auricular no especificada,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1125,1125,I10,Hipertensión esencial (primaria),principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+1126,1126,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,78,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1127,1127,B34.9,"Infección viral, no especificada",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+1128,1128,M17.0,"Artrosis primaria de rodilla, bilateral",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1129,1129,L40.0,Psoriasis vulgar,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1130,1130,E03.9,"Hipotiroidismo, no especificado",principal,80,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1131,1131,L30.9,"Dermatitis, no especificada",principal,77,Validado,CIE-10-ES 6.ª ed. 2026,1
+1132,1132,M17.0,"Artrosis primaria de rodilla, bilateral",principal,67,Validado,CIE-10-ES 6.ª ed. 2026,1
+1133,1133,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,74,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1134,1134,J20.9,"Bronquitis aguda, no especificada",principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1135,1135,Z23,Contacto para vacunación,principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+1136,1136,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,77,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1137,1137,F32.A,"Depresión, no especificada",principal,69,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1138,1138,R07.9,"Dolor torácico, no especificado",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+1139,1139,E66.9,"Obesidad, no especificada",principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+1140,1140,R51.9,"Cefalea, no especificada",principal,63,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1141,1141,E66.9,"Obesidad, no especificada",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+1142,1142,M81.0,"Osteoporosis relacionada con la edad, sin fractura patológica actual",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+1143,1143,F41.9,"Trastorno de ansiedad, no especificado",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1144,1144,F41.9,"Trastorno de ansiedad, no especificado",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+1145,1145,I48.91,Fibrilación auricular no especificada,principal,82,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1146,1146,M17.0,"Artrosis primaria de rodilla, bilateral",principal,62,Validado,CIE-10-ES 6.ª ed. 2026,1
+1147,1147,N20.0,Cálculo del riñón,principal,83,Validado,CIE-10-ES 6.ª ed. 2026,1
+1148,1148,O80,Admisión para el parto a término no complicado,principal,78,Validado,CIE-10-ES 6.ª ed. 2026,1
+1149,1149,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1150,1150,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,97,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1151,1151,Z23,Contacto para vacunación,principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+1152,1152,Z38.00,"Nacido vivo único, parto vaginal",principal,98,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1153,1153,M17.0,"Artrosis primaria de rodilla, bilateral",principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1154,1154,L30.9,"Dermatitis, no especificada",principal,81,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1155,1155,E78.5,"Hiperlipidemia, no especificada",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1156,1156,R10.9,Dolor abdominal no especificado,principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+1157,1157,J18.9,"Neumonía, microorganismo no especificado",principal,91,Validado,CIE-10-ES 6.ª ed. 2026,1
+1158,1158,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,94,Validado,CIE-10-ES 6.ª ed. 2026,1
+1159,1159,J20.9,"Bronquitis aguda, no especificada",principal,75,Validado,CIE-10-ES 6.ª ed. 2026,1
+1160,1160,E11.9,Diabetes mellitus tipo 2 sin complicaciones,principal,64,Validado,CIE-10-ES 6.ª ed. 2026,1
+1161,1161,H25.9,"Catarata senil, no especificada",principal,89,Validado,CIE-10-ES 6.ª ed. 2026,1
+1162,1162,R07.9,"Dolor torácico, no especificado",principal,80,Validado,CIE-10-ES 6.ª ed. 2026,1
+1163,1163,D64.9,"Anemia, no especificada",principal,94,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1164,1164,M54.50,"Dolor en la parte inferior de la espalda, no especificado",principal,73,Validado,CIE-10-ES 6.ª ed. 2026,1
+1165,1165,A09,"Gastroenteritis y colitis infecciosas, no especificadas",principal,70,Validado,CIE-10-ES 6.ª ed. 2026,1
+1166,1166,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,83,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1167,1167,M17.0,"Artrosis primaria de rodilla, bilateral",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1168,1168,R07.9,"Dolor torácico, no especificado",principal,73,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1169,1169,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1170,1170,L40.0,Psoriasis vulgar,principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1171,1171,J44.9,"Enfermedad pulmonar obstructiva crónica, no especificada",principal,85,Validado,CIE-10-ES 6.ª ed. 2026,1
+1172,1172,E78.5,"Hiperlipidemia, no especificada",principal,68,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1173,1173,R51.9,"Cefalea, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+1174,1174,E10.9,Diabetes mellitus tipo 1 sin complicaciones,principal,86,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1175,1175,J45.909,"Asma no especificada, sin complicaciones",principal,86,Validado,CIE-10-ES 6.ª ed. 2026,1
+1176,1176,N20.0,Cálculo del riñón,principal,95,Validado,CIE-10-ES 6.ª ed. 2026,1
+1177,1177,E78.5,"Hiperlipidemia, no especificada",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+1178,1178,R07.9,"Dolor torácico, no especificado",principal,96,Validado,CIE-10-ES 6.ª ed. 2026,1
+1179,1179,Z38.00,"Nacido vivo único, parto vaginal",principal,92,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1180,1180,F32.A,"Depresión, no especificada",principal,65,Validado,CIE-10-ES 6.ª ed. 2026,1
+1181,1181,G40.909,"Epilepsia, no especificada, no intratable, sin estado de mal epiléptico",principal,96,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1182,1182,M17.0,"Artrosis primaria de rodilla, bilateral",principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1183,1183,E66.9,"Obesidad, no especificada",principal,91,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1184,1184,L40.0,Psoriasis vulgar,principal,81,Validado,CIE-10-ES 6.ª ed. 2026,1
+1185,1185,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,63,Validado,CIE-10-ES 6.ª ed. 2026,1
+1186,1186,I25.10,Enfermedad cardiaca aterosclerótica de arteria coronaria nativa sin angina de pecho,principal,69,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1187,1187,R10.9,Dolor abdominal no especificado,principal,76,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1188,1188,D64.9,"Anemia, no especificada",principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1189,1189,F41.9,"Trastorno de ansiedad, no especificado",principal,72,Validado,CIE-10-ES 6.ª ed. 2026,1
+1190,1190,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,85,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1191,1191,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,70,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1192,1192,Z23,Contacto para vacunación,principal,65,Rechazado,CIE-10-ES 6.ª ed. 2026,1
+1193,1193,F41.9,"Trastorno de ansiedad, no especificado",principal,87,Validado,CIE-10-ES 6.ª ed. 2026,1
+1194,1194,N18.9,"Enfermedad renal crónica, no especificada",principal,62,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1195,1195,I48.91,Fibrilación auricular no especificada,principal,88,Validado,CIE-10-ES 6.ª ed. 2026,1
+1196,1196,R07.9,"Dolor torácico, no especificado",principal,75,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1197,1197,N40.0,Hiperplasia prostática benigna sin síntomas de tracto urinario inferior,principal,95,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1198,1198,K21.9,Enfermedad por reflujo gastroesofágico sin esofagitis,principal,82,Pendiente,CIE-10-ES 6.ª ed. 2026,1
+1199,1199,N18.9,"Enfermedad renal crónica, no especificada",principal,79,Validado,CIE-10-ES 6.ª ed. 2026,1
+1200,1200,Z00.00,Contacto para reconocimiento médico general,principal,62,Rechazado,CIE-10-ES 6.ª ed. 2026,1

@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --primary:#00B8A9;
+  --primary-dark:#0E5A66;
+  --primary-soft:#D9F5F1;
+  --primary-soft2:#EFFBFA;
+  --blue:#2A7ABF;
+  --violet:#5B3FBF;
+  --bg:#F4F7FB;
+  --surface:#FFFFFF;
+  --surface-2:#EAF2F8;
+  --ink:#102A2A;
+  --muted:#64748B;
+  --line:#E6EDF5;
+  --amber:#FFB020;
+  --amber-soft:#FFF3D6;
+  --rose:#F05A6E;
+  --rose-soft:#FFE8EB;
+  --green:#1FA47A;
+  --green-soft:#DDF5EA;
+  --violet-soft:#EDEAFF;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0B2024;
+    --surface:#142F33;
+    --surface-2:#1B3A40;
+    --ink:#EDFAF9;
+    --muted:#A7C2C2;
+    --line:#2A4646;
+    --primary-soft:#173F3F;
+    --primary-soft2:#173333;
+    --amber-soft:#3D3317;
+    --rose-soft:#3F2429;
+    --green-soft:#173B30;
+    --violet-soft:#2A2A4A;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+.font-display{font-family:'Fraunces',Georgia,serif}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:0 12px 32px rgba(15,45,80,.06)}
+.card-hover{transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
+.card-hover:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(15,45,80,.12);border-color:#D8E6F3}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:700;line-height:1}
+.input{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);outline:none;transition:box-shadow .2s ease,border-color .2s ease}
+.input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(0,184,169,.14)}
+.input::placeholder{color:var(--muted)}
+.btn-primary{background:linear-gradient(90deg,#00B8A9,#2A7ABF 58%,#5B3FBF);color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:800;font-size:13px;box-shadow:0 12px 24px rgba(42,122,191,.28);transition:transform .2s ease, box-shadow .2s ease}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 16px 28px rgba(42,122,191,.34)}
+.btn-primary:disabled{opacity:.55;cursor:wait;transform:none}
+.btn-ghost{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 15px;font-weight:700;font-size:13px;color:var(--ink);transition:transform .2s ease, box-shadow .2s ease}
+.btn-ghost:hover{transform:translateY(-1px);box-shadow:0 10px 20px rgba(14,90,102,.1)}
+.btn-dark{background:#0E5A66;color:white;border:0;border-radius:999px;padding:11px 18px;font-weight:800;font-size:13px;box-shadow:0 10px 20px rgba(14,90,102,.22)}
+.nav-active{background:linear-gradient(90deg,#00B8A9,#2A7ABF 55%,#5B3FBF);color:#fff!important;box-shadow:0 12px 24px rgba(42,122,191,.30)}
+.progress{height:9px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.progress > div{height:100%;border-radius:999px;background:linear-gradient(90deg,#00B8A9,#2A7ABF,#5B3FBF);transition:width .6s ease}
+.bar{transition:height .5s ease}
+.hero-grad{background:linear-gradient(115deg,#00B8A9 0%,#2A7ABF 48%,#5B3FBF 100%)}
+.hero-animated{background:linear-gradient(115deg,#00B8A9,#2A7ABF,#5B3FBF,#00B8A9);background-size:220% 220%;animation:heroShift 14s ease-in-out infinite}
+@keyframes heroShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.soft-grad{background:linear-gradient(115deg,#DFF7F3 0%,#E2EEF9 52%,#ECE9FF 100%)}
+.module-grad{background:linear-gradient(115deg,rgba(0,184,169,.14),rgba(42,122,191,.13) 52%,rgba(91,63,191,.14))}
+.glass{background:rgba(255,255,255,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+@media (prefers-color-scheme: dark){.glass{background:rgba(20,47,51,.82)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.floaty{animation:floaty 4s ease-in-out infinite}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2A7ABF;outline-offset:2px}
+button{min-height:44px}
+.card button{min-height:0}
+.dock-btn{min-height:52px;min-width:52px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+::selection{background:#00B8A9;color:#fff}
